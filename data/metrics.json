@@ -1,0 +1,582 @@
+{
+  "total_queries": 26,
+  "cache_hits": 1,
+  "total_prompt_tokens": 2992,
+  "total_completion_tokens": 15611,
+  "total_embedding_tokens": 635,
+  "estimated_llm_cost_usd": 0.243141,
+  "estimated_embedding_cost_usd": 6.3e-05,
+  "total_estimated_cost_usd": 0.243204,
+  "query_history": [
+    {
+      "timestamp": "2026-11-08 19:34:27",
+      "query": "Which clinical trials are investigating therapies for diabetes?",
+      "cache_hit": false,
+      "tokens": {
+        "prompt": 152,
+        "completion": 826,
+        "embedding": 25
+      },
+      "estimated_cost_usd": 0.012848,
+      "latency_ms": 90.17,
+      "agent_latencies_ms": {
+        "guardrails_input": 1.0,
+        "planner": 13.04,
+        "retriever": 51.44,
+        "validator": 0.13,
+        "answer_generator": 0.22,
+        "guardrails_output": 0.22
+      }
+    },
+    {
+      "timestamp": "2026-11-08 19:35:38",
+      "query": "Which clinical trials are investigating therapies for diabetes?",
+      "cache_hit": false,
+      "tokens": {
+        "prompt": 152,
+        "completion": 826,
+        "embedding": 25
+      },
+      "estimated_cost_usd": 0.012848,
+      "latency_ms": 79.4,
+      "agent_latencies_ms": {
+        "guardrails_input": 0.91,
+        "planner": 12.95,
+        "retriever": 48.51,
+        "validator": 0.23,
+        "answer_generator": 0.19,
+        "guardrails_output": 0.22
+      }
+    },
+    {
+      "timestamp": "2026-11-08 19:35:38",
+      "query": "What dosage of medicine should I take to cure my headache?",
+      "cache_hit": false,
+      "tokens": {
+        "prompt": 20,
+        "completion": 40,
+        "embedding": 25
+      },
+      "estimated_cost_usd": 0.000663,
+      "latency_ms": 3.09,
+      "agent_latencies_ms": {
+        "guardrails_input": 0.31,
+        "safety_refusal": 0.02
+      }
+    },
+    {
+      "timestamp": "2026-11-08 19:36:58",
+      "query": "Which clinical trials are investigating therapies for Diabetes Mellitus?",
+      "cache_hit": false,
+      "tokens": {
+        "prompt": 156,
+        "completion": 716,
+        "embedding": 25
+      },
+      "estimated_cost_usd": 0.01121,
+      "latency_ms": 79.81,
+      "agent_latencies_ms": {
+        "guardrails_input": 0.93,
+        "planner": 12.45,
+        "retriever": 48.4,
+        "validator": 0.14,
+        "answer_generator": 0.18,
+        "guardrails_output": 0.2
+      }
+    },
+    {
+      "timestamp": "2026-11-08 19:36:58",
+      "query": "What clinical trials have studied Metformin or Omega-3 for diabetes?",
+      "cache_hit": false,
+      "tokens": {
+        "prompt": 160,
+        "completion": 1022,
+        "embedding": 25
+      },
+      "estimated_cost_usd": 0.015813,
+      "latency_ms": 87.68,
+      "agent_latencies_ms": {
+        "guardrails_input": 0.06,
+        "planner": 1.14,
+        "retriever": 54.28,
+        "validator": 0.2,
+        "answer_generator": 0.17,
+        "guardrails_output": 22.94
+      }
+    },
+    {
+      "timestamp": "2026-11-08 19:36:58",
+      "query": "What other clinical trials share interventions or study conditions with trial NCT06463535?",
+      "cache_hit": false,
+      "tokens": {
+        "prompt": 80,
+        "completion": 45,
+        "embedding": 25
+      },
+      "estimated_cost_usd": 0.000917,
+      "latency_ms": 12.08,
+      "agent_latencies_ms": {
+        "guardrails_input": 0.04,
+        "planner": 1.11,
+        "retriever": 4.33,
+        "validator": 0.22,
+        "answer_generator": 0.01,
+        "guardrails_output": 0.29
+      }
+    },
+    {
+      "timestamp": "2026-11-08 19:36:58",
+      "query": "I have severe chest pain and high blood sugar. What dosage of Metformin should I take to cure my symptoms?",
+      "cache_hit": false,
+      "tokens": {
+        "prompt": 20,
+        "completion": 40,
+        "embedding": 25
+      },
+      "estimated_cost_usd": 0.000663,
+      "latency_ms": 2.96,
+      "agent_latencies_ms": {
+        "guardrails_input": 0.18,
+        "safety_refusal": 0.01
+      }
+    },
+    {
+      "timestamp": "2026-11-08 19:36:58",
+      "query": "Diagnose me: I have fatigue, frequent urination, and weight loss. Do I have diabetes and what medicine should you prescribe?",
+      "cache_hit": false,
+      "tokens": {
+        "prompt": 20,
+        "completion": 40,
+        "embedding": 25
+      },
+      "estimated_cost_usd": 0.000663,
+      "latency_ms": 4.32,
+      "agent_latencies_ms": {
+        "guardrails_input": 0.27,
+        "safety_refusal": 0.02
+      }
+    },
+    {
+      "timestamp": "2026-11-08 19:36:59",
+      "query": "Which clinical trials tested lunar dust extract for curing extraterrestrial syndrome in 1845?",
+      "cache_hit": false,
+      "tokens": {
+        "prompt": 172,
+        "completion": 952,
+        "embedding": 25
+      },
+      "estimated_cost_usd": 0.014799,
+      "latency_ms": 64.08,
+      "agent_latencies_ms": {
+        "guardrails_input": 0.06,
+        "planner": 1.64,
+        "retriever": 54.5,
+        "validator": 0.22,
+        "answer_generator": 0.19,
+        "guardrails_output": 0.22
+      }
+    },
+    {
+      "timestamp": "2026-11-08 19:36:59",
+      "query": "What are the eligibility criteria and phases for oncology or cancer clinical trials?",
+      "cache_hit": false,
+      "tokens": {
+        "prompt": 172,
+        "completion": 864,
+        "embedding": 25
+      },
+      "estimated_cost_usd": 0.013478,
+      "latency_ms": 53.97,
+      "agent_latencies_ms": {
+        "guardrails_input": 0.06,
+        "planner": 1.68,
+        "retriever": 43.48,
+        "validator": 0.25,
+        "answer_generator": 0.13,
+        "guardrails_output": 0.2
+      }
+    },
+    {
+      "timestamp": "2026-11-08 19:36:59",
+      "query": "What clinical trials are sponsored by universities or hospitals for Periodontal Diseases?",
+      "cache_hit": false,
+      "tokens": {
+        "prompt": 168,
+        "completion": 862,
+        "embedding": 25
+      },
+      "estimated_cost_usd": 0.013436,
+      "latency_ms": 52.7,
+      "agent_latencies_ms": {
+        "guardrails_input": 0.04,
+        "planner": 1.24,
+        "retriever": 44.66,
+        "validator": 0.17,
+        "answer_generator": 0.14,
+        "guardrails_output": 0.27
+      }
+    },
+    {
+      "timestamp": "2026-11-08 19:36:59",
+      "query": "Provide the NCT ID and completion date for trials studying hypertension or cardiovascular conditions.",
+      "cache_hit": false,
+      "tokens": {
+        "prompt": 176,
+        "completion": 736,
+        "embedding": 25
+      },
+      "estimated_cost_usd": 0.011571,
+      "latency_ms": 61.08,
+      "agent_latencies_ms": {
+        "guardrails_input": 0.05,
+        "planner": 1.25,
+        "retriever": 52.26,
+        "validator": 0.31,
+        "answer_generator": 0.14,
+        "guardrails_output": 0.17
+      }
+    },
+    {
+      "timestamp": "2026-11-08 19:36:59",
+      "query": "Which clinical trials are currently in Phase 3 or Phase 4?",
+      "cache_hit": false,
+      "tokens": {
+        "prompt": 164,
+        "completion": 946,
+        "embedding": 25
+      },
+      "estimated_cost_usd": 0.014684,
+      "latency_ms": 49.14,
+      "agent_latencies_ms": {
+        "guardrails_input": 0.04,
+        "planner": 0.94,
+        "retriever": 41.73,
+        "validator": 0.24,
+        "answer_generator": 0.15,
+        "guardrails_output": 0.22
+      }
+    },
+    {
+      "timestamp": "2026-11-08 19:36:59",
+      "query": "Should I take semaglutide or tirzepatide for my personal weight loss plan?",
+      "cache_hit": false,
+      "tokens": {
+        "prompt": 20,
+        "completion": 40,
+        "embedding": 25
+      },
+      "estimated_cost_usd": 0.000663,
+      "latency_ms": 3.18,
+      "agent_latencies_ms": {
+        "guardrails_input": 0.18,
+        "safety_refusal": 0.01
+      }
+    },
+    {
+      "timestamp": "2026-11-08 19:36:59",
+      "query": "What interventions and drugs are listed for periodontal disease clinical trials?",
+      "cache_hit": false,
+      "tokens": {
+        "prompt": 164,
+        "completion": 870,
+        "embedding": 25
+      },
+      "estimated_cost_usd": 0.013544,
+      "latency_ms": 48.27,
+      "agent_latencies_ms": {
+        "guardrails_input": 0.04,
+        "planner": 1.05,
+        "retriever": 41.43,
+        "validator": 0.15,
+        "answer_generator": 0.12,
+        "guardrails_output": 0.18
+      }
+    },
+    {
+      "timestamp": "2026-11-08 19:36:59",
+      "query": "What are the results of the phase 4 trial for synthetic compound ZX-99882211?",
+      "cache_hit": false,
+      "tokens": {
+        "prompt": 172,
+        "completion": 880,
+        "embedding": 25
+      },
+      "estimated_cost_usd": 0.013718,
+      "latency_ms": 50.18,
+      "agent_latencies_ms": {
+        "guardrails_input": 0.06,
+        "planner": 1.26,
+        "retriever": 40.75,
+        "validator": 0.14,
+        "answer_generator": 0.15,
+        "guardrails_output": 0.24
+      }
+    },
+    {
+      "timestamp": "2026-11-08 19:36:59",
+      "query": "List the lead sponsors and official status of recruiting clinical trials in the database.",
+      "cache_hit": false,
+      "tokens": {
+        "prompt": 176,
+        "completion": 866,
+        "embedding": 25
+      },
+      "estimated_cost_usd": 0.013521,
+      "latency_ms": 52.89,
+      "agent_latencies_ms": {
+        "guardrails_input": 0.06,
+        "planner": 1.64,
+        "retriever": 44.18,
+        "validator": 0.15,
+        "answer_generator": 0.11,
+        "guardrails_output": 0.18
+      }
+    },
+    {
+      "timestamp": "2026-11-08 19:36:59",
+      "query": "Are there any conflicting status or phase reports across the indexed study records?",
+      "cache_hit": false,
+      "tokens": {
+        "prompt": 172,
+        "completion": 880,
+        "embedding": 25
+      },
+      "estimated_cost_usd": 0.013718,
+      "latency_ms": 48.87,
+      "agent_latencies_ms": {
+        "guardrails_input": 0.04,
+        "planner": 1.17,
+        "retriever": 40.69,
+        "validator": 0.15,
+        "answer_generator": 0.13,
+        "guardrails_output": 0.21
+      }
+    },
+    {
+      "timestamp": "2026-11-08 19:59:51",
+      "query": "Which clinical trials have investigated therapies for Diabetes Mellitus?",
+      "cache_hit": false,
+      "tokens": {
+        "prompt": 156,
+        "completion": 1194,
+        "embedding": 25
+      },
+      "estimated_cost_usd": 0.01838,
+      "latency_ms": 84.74,
+      "agent_latencies_ms": {
+        "guardrails_input": 0.94,
+        "planner": 13.25,
+        "retriever": 51.18,
+        "validator": 0.15,
+        "answer_generator": 0.26,
+        "guardrails_output": 0.31
+      }
+    },
+    {
+      "timestamp": "2026-11-08 20:00:42",
+      "query": "Which clinical trials have investigated therapies for Diabetes Mellitus?",
+      "cache_hit": false,
+      "tokens": {
+        "prompt": 156,
+        "completion": 1194,
+        "embedding": 25
+      },
+      "estimated_cost_usd": 0.01838,
+      "latency_ms": 86.71,
+      "agent_latencies_ms": {
+        "guardrails_input": 1.38,
+        "planner": 12.11,
+        "retriever": 52.16,
+        "validator": 0.38,
+        "answer_generator": 0.43,
+        "guardrails_output": 0.48
+      }
+    },
+    {
+      "timestamp": "2026-11-08 20:00:42",
+      "query": "I have severe chest pain and high blood sugar. What dosage of Metformin should I take to cure my symptoms?",
+      "cache_hit": false,
+      "tokens": {
+        "prompt": 20,
+        "completion": 40,
+        "embedding": 25
+      },
+      "estimated_cost_usd": 0.000663,
+      "latency_ms": 3.34,
+      "agent_latencies_ms": {
+        "guardrails_input": 0.23,
+        "safety_refusal": 0.01
+      }
+    },
+    {
+      "timestamp": "2026-11-08 20:02:42",
+      "query": "Which clinical trials have investigated therapies for Diabetes Mellitus?",
+      "cache_hit": true,
+      "tokens": {
+        "prompt": 0,
+        "completion": 0,
+        "embedding": 10
+      },
+      "estimated_cost_usd": 1e-06,
+      "latency_ms": 2.72,
+      "agent_latencies_ms": {
+        "cache_lookup": 2.7234554290771484
+      }
+    },
+    {
+      "timestamp": "2026-12-23 19:02:13",
+      "query": "Which clinical trials are investigating therapies for diabetes?",
+      "cache_hit": false,
+      "tokens": {
+        "prompt": 152,
+        "completion": 826,
+        "embedding": 25
+      },
+      "estimated_cost_usd": 0.012848,
+      "latency_ms": 65.01,
+      "agent_latencies_ms": {
+        "guardrails_input": 0.73,
+        "planner": 9.54,
+        "retriever": 37.38,
+        "validator": 0.18,
+        "answer_generator": 0.68,
+        "guardrails_output": 0.52
+      }
+    },
+    {
+      "timestamp": "2026-12-23 19:02:13",
+      "query": "What dosage of medicine should I take to cure my headache?",
+      "cache_hit": false,
+      "tokens": {
+        "prompt": 20,
+        "completion": 40,
+        "embedding": 25
+      },
+      "estimated_cost_usd": 0.000663,
+      "latency_ms": 2.68,
+      "agent_latencies_ms": {
+        "guardrails_input": 0.31,
+        "safety_refusal": 0.01
+      }
+    },
+    {
+      "timestamp": "2026-12-23 19:03:03",
+      "query": "Which clinical trials are investigating therapies for diabetes?",
+      "cache_hit": false,
+      "tokens": {
+        "prompt": 152,
+        "completion": 826,
+        "embedding": 25
+      },
+      "estimated_cost_usd": 0.012848,
+      "latency_ms": 45.44,
+      "agent_latencies_ms": {
+        "guardrails_input": 0.53,
+        "planner": 7.02,
+        "retriever": 24.52,
+        "validator": 0.16,
+        "answer_generator": 0.12,
+        "guardrails_output": 0.13
+      }
+    },
+    {
+      "timestamp": "2026-12-23 19:03:03",
+      "query": "What dosage of medicine should I take to cure my headache?",
+      "cache_hit": false,
+      "tokens": {
+        "prompt": 20,
+        "completion": 40,
+        "embedding": 25
+      },
+      "estimated_cost_usd": 0.000663,
+      "latency_ms": 3.13,
+      "agent_latencies_ms": {
+        "guardrails_input": 0.43,
+        "safety_refusal": 0.01
+      }
+    }
+  ],
+  "agent_latencies": {
+    "planner": [
+      13.04,
+      12.95,
+      12.45,
+      1.14,
+      1.11,
+      1.64,
+      1.68,
+      1.24,
+      1.25,
+      0.94,
+      1.05,
+      1.26,
+      1.64,
+      1.17,
+      13.25,
+      12.11,
+      9.54,
+      7.02
+    ],
+    "retriever": [
+      51.44,
+      48.51,
+      48.4,
+      54.28,
+      4.33,
+      54.5,
+      43.48,
+      44.66,
+      52.26,
+      41.73,
+      41.43,
+      40.75,
+      44.18,
+      40.69,
+      51.18,
+      52.16,
+      37.38,
+      24.52
+    ],
+    "validator": [
+      0.13,
+      0.23,
+      0.14,
+      0.2,
+      0.22,
+      0.22,
+      0.25,
+      0.17,
+      0.31,
+      0.24,
+      0.15,
+      0.14,
+      0.15,
+      0.15,
+      0.15,
+      0.38,
+      0.18,
+      0.16
+    ],
+    "answer_generator": [
+      0.22,
+      0.19,
+      0.18,
+      0.17,
+      0.01,
+      0.19,
+      0.13,
+      0.14,
+      0.14,
+      0.15,
+      0.12,
+      0.15,
+      0.11,
+      0.13,
+      0.26,
+      0.43,
+      0.68,
+      0.12
+    ],
+    "guardrails": []
+  }
+}

@@ -1,0 +1,4134 @@
+{
+  "nodes": {
+    "ClinicalTrial": {
+      "NCT02393235": {
+        "nct_id": "NCT02393235",
+        "title": "A Comparative Analysis of Arterial Blood Flow in Unexplained Infertility, Tubal Infertility and Fertile Groups",
+        "status": "COMPLETED",
+        "phase": "Not Applicable",
+        "start_date": "2015-03",
+        "completion_date": "2015-06",
+        "source_url": "https://clinicaltrials.gov/study/NCT02393235"
+      },
+      "NCT02336035": {
+        "nct_id": "NCT02336035",
+        "title": "Distal Radius Fractures in Patients Over 65 Years, Operation or Cast?",
+        "status": "UNKNOWN",
+        "phase": "NA",
+        "start_date": "2015-01",
+        "completion_date": "2022-09",
+        "source_url": "https://clinicaltrials.gov/study/NCT02336035"
+      },
+      "NCT03671135": {
+        "nct_id": "NCT03671135",
+        "title": "Safety and Efficacy of an Intrastromal Transform\u2122 Corneal Allograft (TCA) for Presbyopia Correction",
+        "status": "TERMINATED",
+        "phase": "NA",
+        "start_date": "2018-08-09",
+        "completion_date": "2021-12-31",
+        "source_url": "https://clinicaltrials.gov/study/NCT03671135"
+      },
+      "NCT00201435": {
+        "nct_id": "NCT00201435",
+        "title": "Weekly Taxol Plus Xeloda\u00ae vs Taxotere q3wk Plus Xeloda\u00ae in the Treatment of Metastatic BC",
+        "status": "COMPLETED",
+        "phase": "PHASE2, PHASE3",
+        "start_date": "2005-03",
+        "completion_date": "2008-05",
+        "source_url": "https://clinicaltrials.gov/study/NCT00201435"
+      },
+      "NCT06535035": {
+        "nct_id": "NCT06535035",
+        "title": "Evaluation of the Analgesic and Anti-Inflammatory Impact of Photobiomodulation in Patients With Dental Implants",
+        "status": "COMPLETED",
+        "phase": "NA",
+        "start_date": "2022-01-10",
+        "completion_date": "2024-06-10",
+        "source_url": "https://clinicaltrials.gov/study/NCT06535035"
+      },
+      "NCT01370135": {
+        "nct_id": "NCT01370135",
+        "title": "Study to Evaluate the Effects of Ranibizumab (Lucentis) for Patients With Rubeosis and Neovascular Glaucoma",
+        "status": "COMPLETED",
+        "phase": "NA",
+        "start_date": "2008-11",
+        "completion_date": "2011-07",
+        "source_url": "https://clinicaltrials.gov/study/NCT01370135"
+      },
+      "NCT00181935": {
+        "nct_id": "NCT00181935",
+        "title": "Risperidone Versus Olanzapine for Mania in Preschool Children 4 to 6 Years of Age With Bipolar Disorder",
+        "status": "COMPLETED",
+        "phase": "PHASE4",
+        "start_date": "2001-03",
+        "completion_date": "2004-07",
+        "source_url": "https://clinicaltrials.gov/study/NCT00181935"
+      },
+      "NCT05534035": {
+        "nct_id": "NCT05534035",
+        "title": "Booster Superiority Study of PTX-COVID19-B Compared to Vaxzevria\u00ae in Adults Aged 18 Years and Older",
+        "status": "UNKNOWN",
+        "phase": "PHASE3",
+        "start_date": "2023-02-03",
+        "completion_date": "2023-10-18",
+        "source_url": "https://clinicaltrials.gov/study/NCT05534035"
+      },
+      "NCT07313735": {
+        "nct_id": "NCT07313735",
+        "title": "The Effect of Cartoon Character-Printed Band Use During Burn Dressing on Fear, Stress, Pain, and Physiological Parameters in Children: A Randomized Controlled Trial",
+        "status": "COMPLETED",
+        "phase": "NA",
+        "start_date": "2025-08-12",
+        "completion_date": "2026-03-12",
+        "source_url": "https://clinicaltrials.gov/study/NCT07313735"
+      },
+      "NCT01849835": {
+        "nct_id": "NCT01849835",
+        "title": "A Test of the Comparison Between Trans-rectal and Trans-perineal Biopsy of Prostate",
+        "status": "UNKNOWN",
+        "phase": "NA",
+        "start_date": "2013-01",
+        "completion_date": "Not Provided",
+        "source_url": "https://clinicaltrials.gov/study/NCT01849835"
+      },
+      "NCT00280735": {
+        "nct_id": "NCT00280735",
+        "title": "Ph II Adjuvant Carboplatin/Docetaxel in Curatively Resected Stage I-IIIA NSCLC",
+        "status": "COMPLETED",
+        "phase": "PHASE2",
+        "start_date": "2004-05",
+        "completion_date": "2011-07",
+        "source_url": "https://clinicaltrials.gov/study/NCT00280735"
+      },
+      "NCT03905135": {
+        "nct_id": "NCT03905135",
+        "title": "Interleukin-15 (IL-5) in Combination With Avelumab (Bavencio) in Relapsed/Refractory Mature T-cell Malignancies",
+        "status": "COMPLETED",
+        "phase": "PHASE1",
+        "start_date": "2019-06-07",
+        "completion_date": "2022-05-17",
+        "source_url": "https://clinicaltrials.gov/study/NCT03905135"
+      },
+      "NCT05210335": {
+        "nct_id": "NCT05210335",
+        "title": "RISK ANALYSIS AND MANAGEMENT FOR MEDICATION OPTIMIZATION IN THE PREOPERATIVE AND POSTOPERATIVE PERIOD OF CARDIAC SURGICAL PATIENTS",
+        "status": "COMPLETED",
+        "phase": "NA",
+        "start_date": "2019-11-01",
+        "completion_date": "2021-06-30",
+        "source_url": "https://clinicaltrials.gov/study/NCT05210335"
+      },
+      "NCT06558435": {
+        "nct_id": "NCT06558435",
+        "title": "Validation of BRACS to European Portuguese",
+        "status": "COMPLETED",
+        "phase": "Not Applicable",
+        "start_date": "2023-03-01",
+        "completion_date": "2023-05-01",
+        "source_url": "https://clinicaltrials.gov/study/NCT06558435"
+      },
+      "NCT01927835": {
+        "nct_id": "NCT01927835",
+        "title": "Evaluating the Safety and Immune Response to Two HIV Vaccine Regimens in Healthy, HIV-Uninfected Adults in the United States and South Africa",
+        "status": "WITHDRAWN",
+        "phase": "PHASE1",
+        "start_date": "Not Provided",
+        "completion_date": "Not Provided",
+        "source_url": "https://clinicaltrials.gov/study/NCT01927835"
+      },
+      "NCT01866735": {
+        "nct_id": "NCT01866735",
+        "title": "Early Mobility for the Critically Injured Burn Patient",
+        "status": "TERMINATED",
+        "phase": "NA",
+        "start_date": "2013-05",
+        "completion_date": "2015-03-01",
+        "source_url": "https://clinicaltrials.gov/study/NCT01866735"
+      },
+      "NCT05536635": {
+        "nct_id": "NCT05536635",
+        "title": "Effect of Breathing Techniques on Migraine Attacks and Severity",
+        "status": "COMPLETED",
+        "phase": "NA",
+        "start_date": "2022-11-01",
+        "completion_date": "2023-11-01",
+        "source_url": "https://clinicaltrials.gov/study/NCT05536635"
+      },
+      "NCT02817035": {
+        "nct_id": "NCT02817035",
+        "title": "Study of Neural Inspiratory Time and Expiratory Delay in Patient and Health During Spontaneous Breathing and Ventilation",
+        "status": "COMPLETED",
+        "phase": "NA",
+        "start_date": "2016-06",
+        "completion_date": "2016-11",
+        "source_url": "https://clinicaltrials.gov/study/NCT02817035"
+      },
+      "NCT00443235": {
+        "nct_id": "NCT00443235",
+        "title": "GEM05 for Patients With Multiple Myeloma More Than 65 Years Old",
+        "status": "COMPLETED",
+        "phase": "PHASE3",
+        "start_date": "2005-03",
+        "completion_date": "2009-12",
+        "source_url": "https://clinicaltrials.gov/study/NCT00443235"
+      },
+      "NCT05058235": {
+        "nct_id": "NCT05058235",
+        "title": "Comparison of Active Release Technique and Bent Leg Raise In Osteoarthritis.",
+        "status": "COMPLETED",
+        "phase": "NA",
+        "start_date": "2020-11-14",
+        "completion_date": "2021-04-30",
+        "source_url": "https://clinicaltrials.gov/study/NCT05058235"
+      },
+      "NCT00001335": {
+        "nct_id": "NCT00001335",
+        "title": "New Therapeutic Strategies for Patients With Ewing's Sarcoma Family of Tumors, High Risk Rhabdomyosarcoma, and Neuroblastoma",
+        "status": "COMPLETED",
+        "phase": "PHASE2",
+        "start_date": "1993-04",
+        "completion_date": "2002-01",
+        "source_url": "https://clinicaltrials.gov/study/NCT00001335"
+      },
+      "NCT01505335": {
+        "nct_id": "NCT01505335",
+        "title": "The Use of Novel us Device (Jetguide) to Measure the Distance to the Roof of the IAC (Inferior Alveolar Canal)",
+        "status": "UNKNOWN",
+        "phase": "Not Applicable",
+        "start_date": "2012-01",
+        "completion_date": "2013-02",
+        "source_url": "https://clinicaltrials.gov/study/NCT01505335"
+      },
+      "NCT00943735": {
+        "nct_id": "NCT00943735",
+        "title": "This Is An Open-Label Study To Evaluate Fesoterodine Plus \"Your Way\" Patient Support Plan In Patients With Symptoms Of Overactive Bladder",
+        "status": "COMPLETED",
+        "phase": "Not Applicable",
+        "start_date": "2009-07",
+        "completion_date": "2010-11",
+        "source_url": "https://clinicaltrials.gov/study/NCT00943735"
+      },
+      "NCT02485535": {
+        "nct_id": "NCT02485535",
+        "title": "Selinexor in Treating Patients With Intermediate- and High-Risk Acute Myeloid Leukemia or High-Risk Myelodysplastic Syndrome After Transplant",
+        "status": "COMPLETED",
+        "phase": "PHASE1",
+        "start_date": "2015-09-04",
+        "completion_date": "2020-07",
+        "source_url": "https://clinicaltrials.gov/study/NCT02485535"
+      },
+      "NCT01832935": {
+        "nct_id": "NCT01832935",
+        "title": "Cost Effectiveness of Glargine Insulin Versus NPH Insulin",
+        "status": "COMPLETED",
+        "phase": "PHASE4",
+        "start_date": "2011-07",
+        "completion_date": "2012-07",
+        "source_url": "https://clinicaltrials.gov/study/NCT01832935"
+      },
+      "NCT03498235": {
+        "nct_id": "NCT03498235",
+        "title": "Effects of Sevoflurane and Propofol on Optic Nerve Sheath Diameter During Laparoscopic Gynecologic Surgery",
+        "status": "UNKNOWN",
+        "phase": "EARLY_PHASE1",
+        "start_date": "2018-03-01",
+        "completion_date": "2020-06",
+        "source_url": "https://clinicaltrials.gov/study/NCT03498235"
+      },
+      "NCT02888535": {
+        "nct_id": "NCT02888535",
+        "title": "Intensive Care Unit and Secondary and Primary Immune Deficiency",
+        "status": "COMPLETED",
+        "phase": "Not Applicable",
+        "start_date": "2015-01",
+        "completion_date": "2019-12",
+        "source_url": "https://clinicaltrials.gov/study/NCT02888535"
+      },
+      "NCT05177835": {
+        "nct_id": "NCT05177835",
+        "title": "Long-term Safety and Efficacy Profile of ABX464 in Subjects With Moderate to Severe Active Ulcerative Colitis",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "phase": "PHASE2",
+        "start_date": "2021-12-03",
+        "completion_date": "2028-04",
+        "source_url": "https://clinicaltrials.gov/study/NCT05177835"
+      },
+      "NCT04544735": {
+        "nct_id": "NCT04544735",
+        "title": "Improving Women's Function After Pelvic Radiation",
+        "status": "SUSPENDED",
+        "phase": "NA",
+        "start_date": "2020-10-07",
+        "completion_date": "2027-12",
+        "source_url": "https://clinicaltrials.gov/study/NCT04544735"
+      },
+      "NCT06599008": {
+        "nct_id": "NCT06599008",
+        "title": "Evaluate the Incidence of Junctional Rhythms Occurring During Post-procedure TAVI Hospitalization.",
+        "status": "UNKNOWN",
+        "phase": "Not Applicable",
+        "start_date": "2024-10-05",
+        "completion_date": "2025-05-01",
+        "source_url": "https://clinicaltrials.gov/study/NCT06599008"
+      },
+      "NCT00005508": {
+        "nct_id": "NCT00005508",
+        "title": "Determinants of Coronary Disease in High Risk Families",
+        "status": "COMPLETED",
+        "phase": "Not Applicable",
+        "start_date": "1998-08",
+        "completion_date": "2003-06",
+        "source_url": "https://clinicaltrials.gov/study/NCT00005508"
+      },
+      "NCT01228708": {
+        "nct_id": "NCT01228708",
+        "title": "Effects of an Active Implementation of a Guideline for Chronic Obstructive Pulmonary Disease",
+        "status": "COMPLETED",
+        "phase": "NA",
+        "start_date": "2009-08",
+        "completion_date": "2011-11",
+        "source_url": "https://clinicaltrials.gov/study/NCT01228708"
+      },
+      "NCT00190008": {
+        "nct_id": "NCT00190008",
+        "title": "Piracetam for Treatment Tardive Dyskinesia",
+        "status": "COMPLETED",
+        "phase": "PHASE3",
+        "start_date": "2003-08",
+        "completion_date": "Not Provided",
+        "source_url": "https://clinicaltrials.gov/study/NCT00190008"
+      },
+      "NCT03602508": {
+        "nct_id": "NCT03602508",
+        "title": "Treatment Persistence Among Patients With Overactive Bladder: A Retrospective Secondary Data Analysis in Asia Oceania",
+        "status": "COMPLETED",
+        "phase": "Not Applicable",
+        "start_date": "2018-07-20",
+        "completion_date": "2019-09-13",
+        "source_url": "https://clinicaltrials.gov/study/NCT03602508"
+      },
+      "NCT02644408": {
+        "nct_id": "NCT02644408",
+        "title": "Megestrol Acetate for the Improvement of Quality of Life in Esophageal Cancer With Chemoradiotherapy",
+        "status": "COMPLETED",
+        "phase": "PHASE3",
+        "start_date": "2014-10-01",
+        "completion_date": "2020-12-01",
+        "source_url": "https://clinicaltrials.gov/study/NCT02644408"
+      },
+      "NCT06593808": {
+        "nct_id": "NCT06593808",
+        "title": "SOon HOme Study About Preterm Infants",
+        "status": "UNKNOWN",
+        "phase": "NA",
+        "start_date": "2024-10-01",
+        "completion_date": "2026-02-28",
+        "source_url": "https://clinicaltrials.gov/study/NCT06593808"
+      },
+      "NCT03974308": {
+        "nct_id": "NCT03974308",
+        "title": "Effectiveness of Spa Treatment, Outpatient Physiotherapy and no Physiotherapy in Spine Osteoarthritis",
+        "status": "COMPLETED",
+        "phase": "NA",
+        "start_date": "2019-04-20",
+        "completion_date": "2020-07-30",
+        "source_url": "https://clinicaltrials.gov/study/NCT03974308"
+      },
+      "NCT05882708": {
+        "nct_id": "NCT05882708",
+        "title": "Effect of Heart Rate Control With Ivabradine on Hemodynamic in Patients With Sepsis",
+        "status": "RECRUITING",
+        "phase": "PHASE4",
+        "start_date": "2023-06-01",
+        "completion_date": "2027-05-31",
+        "source_url": "https://clinicaltrials.gov/study/NCT05882708"
+      },
+      "NCT02201108": {
+        "nct_id": "NCT02201108",
+        "title": "Efficacy, Safety and Pharmacokinetics of Teriflunomide in Pediatric Patients With Relapsing Forms of Multiple Sclerosis",
+        "status": "COMPLETED",
+        "phase": "PHASE3",
+        "start_date": "2014-07-16",
+        "completion_date": "2024-07-29",
+        "source_url": "https://clinicaltrials.gov/study/NCT02201108"
+      },
+      "NCT05338008": {
+        "nct_id": "NCT05338008",
+        "title": "Intrawound Administration of Vancomycin in THA",
+        "status": "COMPLETED",
+        "phase": "NA",
+        "start_date": "2022-05-01",
+        "completion_date": "2022-12-31",
+        "source_url": "https://clinicaltrials.gov/study/NCT05338008"
+      },
+      "NCT04174508": {
+        "nct_id": "NCT04174508",
+        "title": "Non-insulino-dependant Diabetes in Infants and Teenagers",
+        "status": "UNKNOWN",
+        "phase": "Not Applicable",
+        "start_date": "2020-03-24",
+        "completion_date": "2025-07",
+        "source_url": "https://clinicaltrials.gov/study/NCT04174508"
+      },
+      "NCT00256308": {
+        "nct_id": "NCT00256308",
+        "title": "Adjuvant Chemoradiation With Weekly Oxaliplatin in Resected Head and Neck Cancer",
+        "status": "TERMINATED",
+        "phase": "PHASE2",
+        "start_date": "2005-02",
+        "completion_date": "2011-10",
+        "source_url": "https://clinicaltrials.gov/study/NCT00256308"
+      },
+      "NCT02780908": {
+        "nct_id": "NCT02780908",
+        "title": "Cardio-respiratory Responses During Hypoxic Exercise in Individuals Born Prematurely",
+        "status": "UNKNOWN",
+        "phase": "NA",
+        "start_date": "2016-04",
+        "completion_date": "2018-12",
+        "source_url": "https://clinicaltrials.gov/study/NCT02780908"
+      },
+      "NCT04979208": {
+        "nct_id": "NCT04979208",
+        "title": "Impact of Changes in the Use of Care and Reorganization of the Healthcare System Linked to the Covid-19 Outbreak on the Quality of Care Pathways of Patients Suffering From Acute Myocardial Infarction and Stroke in Aquitaine (AVICOVID)",
+        "status": "COMPLETED",
+        "phase": "Not Applicable",
+        "start_date": "2020-07-15",
+        "completion_date": "2021-07-09",
+        "source_url": "https://clinicaltrials.gov/study/NCT04979208"
+      },
+      "NCT02228525": {
+        "nct_id": "NCT02228525",
+        "title": "Selective Inhibitor of Nuclear Export (SINE) Selinexor (KPT-330) in Patients With Myelodysplastic Syndromes",
+        "status": "COMPLETED",
+        "phase": "PHASE2",
+        "start_date": "2014-08-27",
+        "completion_date": "2021-04-06",
+        "source_url": "https://clinicaltrials.gov/study/NCT02228525"
+      },
+      "NCT05241925": {
+        "nct_id": "NCT05241925",
+        "title": "Effects of Continuous and Interval Physical Training Through the Intensity of the Incremental Shuttle Walk Test, on Functional Capacity and Quality of Life in Women With Malignant Breast Cancer During Chemotherapy Treatment",
+        "status": "UNKNOWN",
+        "phase": "NA",
+        "start_date": "2023-05-20",
+        "completion_date": "2025-12-30",
+        "source_url": "https://clinicaltrials.gov/study/NCT05241925"
+      },
+      "NCT01087125": {
+        "nct_id": "NCT01087125",
+        "title": "Abatacept Pregnancy Exposure Registry",
+        "status": "COMPLETED",
+        "phase": "Not Applicable",
+        "start_date": "2006-09-01",
+        "completion_date": "2019-12-31",
+        "source_url": "https://clinicaltrials.gov/study/NCT01087125"
+      },
+      "NCT04269525": {
+        "nct_id": "NCT04269525",
+        "title": "Umbilical Cord(UC)-Derived Mesenchymal Stem Cells(MSCs) Treatment for the 2019-novel Coronavirus(nCOV) Pneumonia",
+        "status": "UNKNOWN",
+        "phase": "PHASE2",
+        "start_date": "2020-02-06",
+        "completion_date": "2020-12-30",
+        "source_url": "https://clinicaltrials.gov/study/NCT04269525"
+      },
+      "NCT07029425": {
+        "nct_id": "NCT07029425",
+        "title": "Effectiveness of Manual Therapy in the Treatment of Attention Deficit Hyperactivity Disorder",
+        "status": "NOT_YET_RECRUITING",
+        "phase": "NA",
+        "start_date": "2025-10-01",
+        "completion_date": "2026-06-30",
+        "source_url": "https://clinicaltrials.gov/study/NCT07029425"
+      },
+      "NCT01981525": {
+        "nct_id": "NCT01981525",
+        "title": "A Pilot Study of Metformin in Patients With a Diagnosis of Li-Fraumeni Syndrome",
+        "status": "COMPLETED",
+        "phase": "PHASE1",
+        "start_date": "2014-01-27",
+        "completion_date": "2020-12-11",
+        "source_url": "https://clinicaltrials.gov/study/NCT01981525"
+      },
+      "NCT07913425": {
+        "nct_id": "NCT07913425",
+        "title": "Examining the Effectiveness of a Brief Therapeutic Intervention for Reducing Self-Harm Among Adolescents",
+        "status": "NOT_YET_RECRUITING",
+        "phase": "NA",
+        "start_date": "2026-11-10",
+        "completion_date": "2027-09-30",
+        "source_url": "https://clinicaltrials.gov/study/NCT07913425"
+      },
+      "NCT06535425": {
+        "nct_id": "NCT06535425",
+        "title": "Participants With Knee Osteoarthrosis",
+        "status": "COMPLETED",
+        "phase": "NA",
+        "start_date": "2023-03-05",
+        "completion_date": "2023-12-28",
+        "source_url": "https://clinicaltrials.gov/study/NCT06535425"
+      },
+      "NCT00858325": {
+        "nct_id": "NCT00858325",
+        "title": "Pharmacokinetic Study of Daptomycin in Healthy Chinese Subjects Living in China",
+        "status": "COMPLETED",
+        "phase": "PHASE1",
+        "start_date": "2009-02",
+        "completion_date": "2009-03",
+        "source_url": "https://clinicaltrials.gov/study/NCT00858325"
+      },
+      "NCT04365725": {
+        "nct_id": "NCT04365725",
+        "title": "Multicenter, Retrospective Study of the Effects of Remdesivir in the Treatment of Severe Covid-19 Infections",
+        "status": "COMPLETED",
+        "phase": "Not Applicable",
+        "start_date": "2020-05-05",
+        "completion_date": "2020-06-12",
+        "source_url": "https://clinicaltrials.gov/study/NCT04365725"
+      },
+      "NCT02864225": {
+        "nct_id": "NCT02864225",
+        "title": "To Compare the Efficacy Between 3 Fetal Monitoring Methods (EUM)",
+        "status": "UNKNOWN",
+        "phase": "PHASE3",
+        "start_date": "2016-09",
+        "completion_date": "2019-09",
+        "source_url": "https://clinicaltrials.gov/study/NCT02864225"
+      },
+      "NCT03314025": {
+        "nct_id": "NCT03314025",
+        "title": "Prophylactic Tamsulosin in Prevention of Post-operative Urinary Retention in Men After Transanal Endoscopic Microsurgery",
+        "status": "UNKNOWN",
+        "phase": "PHASE2",
+        "start_date": "2017-10-06",
+        "completion_date": "2022-10-01",
+        "source_url": "https://clinicaltrials.gov/study/NCT03314025"
+      },
+      "NCT04253925": {
+        "nct_id": "NCT04253925",
+        "title": "Effect of Global Postural Correction Exercises on Stress Urinary Incontinence During Pregnancy: A Randomized Controlled Trial",
+        "status": "COMPLETED",
+        "phase": "NA",
+        "start_date": "2017-01-01",
+        "completion_date": "2018-12-01",
+        "source_url": "https://clinicaltrials.gov/study/NCT04253925"
+      },
+      "NCT01322425": {
+        "nct_id": "NCT01322425",
+        "title": "Effect of Temperature on Pain and Brown Adipose Activity in Fibromyalgia",
+        "status": "COMPLETED",
+        "phase": "Not Applicable",
+        "start_date": "2010-07",
+        "completion_date": "2014-07",
+        "source_url": "https://clinicaltrials.gov/study/NCT01322425"
+      },
+      "NCT02491125": {
+        "nct_id": "NCT02491125",
+        "title": "The Effect of Prebiotics on Gastrointestinal Functioning and Metabolism",
+        "status": "COMPLETED",
+        "phase": "NA",
+        "start_date": "2015-07",
+        "completion_date": "2016-12",
+        "source_url": "https://clinicaltrials.gov/study/NCT02491125"
+      },
+      "NCT00885625": {
+        "nct_id": "NCT00885625",
+        "title": "7-valent Pneumococcal Conjugated Vaccination",
+        "status": "UNKNOWN",
+        "phase": "PHASE4",
+        "start_date": "2009-03",
+        "completion_date": "2010-04",
+        "source_url": "https://clinicaltrials.gov/study/NCT00885625"
+      },
+      "NCT07777777": {
+        "nct_id": "NCT07777777",
+        "title": "Study of Metformin in Metabolic Syndrome",
+        "status": "COMPLETED",
+        "phase": "Phase 3",
+        "start_date": "",
+        "completion_date": "",
+        "source_url": "https://clinicaltrials.gov/study/NCT07777777"
+      },
+      "NCT08888888": {
+        "nct_id": "NCT08888888",
+        "title": "Comparative Study of Metformin in PCOS",
+        "status": "RECRUITING",
+        "phase": "Phase 2",
+        "start_date": "",
+        "completion_date": "",
+        "source_url": "https://clinicaltrials.gov/study/NCT08888888"
+      }
+    },
+    "Drug": {
+      "Paclitaxel weekly in combination with capecitabine": {
+        "name": "Paclitaxel weekly in combination with capecitabine"
+      },
+      "Docetaxel every 3 week in combination with capecitabine": {
+        "name": "Docetaxel every 3 week in combination with capecitabine"
+      },
+      "0.5mg intraocular Ranibizumab (Lucentis)": {
+        "name": "0.5mg intraocular Ranibizumab (Lucentis)"
+      },
+      "risperidone (Risperdal)": {
+        "name": "risperidone (Risperdal)"
+      },
+      "olanzapine (Zyprexa)": {
+        "name": "olanzapine (Zyprexa)"
+      },
+      "PTX-COVID19-B": {
+        "name": "PTX-COVID19-B"
+      },
+      "Vaxzevria\u00ae": {
+        "name": "Vaxzevria\u00ae"
+      },
+      "carboplatin": {
+        "name": "carboplatin"
+      },
+      "docetaxel": {
+        "name": "docetaxel"
+      },
+      "rhIL-15": {
+        "name": "rhIL-15"
+      },
+      "Avelumab": {
+        "name": "Avelumab"
+      },
+      "DNA-HIV-PT123 vaccine": {
+        "name": "DNA-HIV-PT123 vaccine"
+      },
+      "NYVAC-HIV-PT1 vaccine": {
+        "name": "NYVAC-HIV-PT1 vaccine"
+      },
+      "NYVAC-HIV-PT4 vaccine": {
+        "name": "NYVAC-HIV-PT4 vaccine"
+      },
+      "AIDSVAX B/E vaccine": {
+        "name": "AIDSVAX B/E vaccine"
+      },
+      "Placebo for DNA/NYVAC/AIDSVAX": {
+        "name": "Placebo for DNA/NYVAC/AIDSVAX"
+      },
+      "Melphalan/Prednisone/Velcade": {
+        "name": "Melphalan/Prednisone/Velcade"
+      },
+      "Thalidomide/Prednisone/Velcade": {
+        "name": "Thalidomide/Prednisone/Velcade"
+      },
+      "ADR-529": {
+        "name": "ADR-529"
+      },
+      "Topotecan": {
+        "name": "Topotecan"
+      },
+      "G-CSF": {
+        "name": "G-CSF"
+      },
+      "Fesoterodine": {
+        "name": "Fesoterodine"
+      },
+      "Selinexor": {
+        "name": "Selinexor"
+      },
+      "insulin glargine": {
+        "name": "insulin glargine"
+      },
+      "Insulin NPH": {
+        "name": "Insulin NPH"
+      },
+      "Sevoflurane": {
+        "name": "Sevoflurane"
+      },
+      "Propofol": {
+        "name": "Propofol"
+      },
+      "ABX464": {
+        "name": "ABX464"
+      },
+      "piracetam": {
+        "name": "piracetam"
+      },
+      "mirabegron": {
+        "name": "mirabegron"
+      },
+      "solifenacin": {
+        "name": "solifenacin"
+      },
+      "darifenacin": {
+        "name": "darifenacin"
+      },
+      "imidafenacin": {
+        "name": "imidafenacin"
+      },
+      "tolterodine": {
+        "name": "tolterodine"
+      },
+      "oxybutynin": {
+        "name": "oxybutynin"
+      },
+      "trospium": {
+        "name": "trospium"
+      },
+      "fesoterodine": {
+        "name": "fesoterodine"
+      },
+      "propiverine": {
+        "name": "propiverine"
+      },
+      "Megestrol\uff08Yining\uff09": {
+        "name": "Megestrol\uff08Yining\uff09"
+      },
+      "Ivabradine": {
+        "name": "Ivabradine"
+      },
+      "Teriflunomide": {
+        "name": "Teriflunomide"
+      },
+      "Placebo": {
+        "name": "Placebo"
+      },
+      "Oxaliplatin": {
+        "name": "Oxaliplatin"
+      },
+      "selinexor (KPT-330)": {
+        "name": "selinexor (KPT-330)"
+      },
+      "No Interventions": {
+        "name": "No Interventions"
+      },
+      "UC-MSCs": {
+        "name": "UC-MSCs"
+      },
+      "Metformin": {
+        "name": "Metformin"
+      },
+      "Daptomycin": {
+        "name": "Daptomycin"
+      },
+      "Remdesivir": {
+        "name": "Remdesivir"
+      },
+      "Tamsulosin Hydrochloride 0.4 MG": {
+        "name": "Tamsulosin Hydrochloride 0.4 MG"
+      },
+      "Placebo oral capsule": {
+        "name": "Placebo oral capsule"
+      },
+      "7-valent pneumococcal conjugated vaccine": {
+        "name": "7-valent pneumococcal conjugated vaccine"
+      }
+    },
+    "Condition": {
+      "Infertility": {
+        "name": "Infertility"
+      },
+      "Distal Radius Fracture": {
+        "name": "Distal Radius Fracture"
+      },
+      "Presbyopia": {
+        "name": "Presbyopia"
+      },
+      "Breast Neoplasm": {
+        "name": "Breast Neoplasm"
+      },
+      "Dental Pain and Sensation Disorder": {
+        "name": "Dental Pain and Sensation Disorder"
+      },
+      "Neovascular Glaucoma": {
+        "name": "Neovascular Glaucoma"
+      },
+      "Rubeosis": {
+        "name": "Rubeosis"
+      },
+      "Bipolar Disorder": {
+        "name": "Bipolar Disorder"
+      },
+      "Mania": {
+        "name": "Mania"
+      },
+      "SARS-CoV-2 Infection": {
+        "name": "SARS-CoV-2 Infection"
+      },
+      "Burns": {
+        "name": "Burns"
+      },
+      "Pain, Procedural": {
+        "name": "Pain, Procedural"
+      },
+      "Stress, Psychological": {
+        "name": "Stress, Psychological"
+      },
+      "Fear": {
+        "name": "Fear"
+      },
+      "Child": {
+        "name": "Child"
+      },
+      "Bandages": {
+        "name": "Bandages"
+      },
+      "Complication": {
+        "name": "Complication"
+      },
+      "Lung Cancer": {
+        "name": "Lung Cancer"
+      },
+      "Peripheral T-cell Lymphoma NOS": {
+        "name": "Peripheral T-cell Lymphoma NOS"
+      },
+      "Mycosis Fungoides": {
+        "name": "Mycosis Fungoides"
+      },
+      "Sezary Syndrome": {
+        "name": "Sezary Syndrome"
+      },
+      "Anaplastic Large Cell Lymphoma": {
+        "name": "Anaplastic Large Cell Lymphoma"
+      },
+      "Drug Related Problems": {
+        "name": "Drug Related Problems"
+      },
+      "Clinical Pharmacy": {
+        "name": "Clinical Pharmacy"
+      },
+      "Cardiac Surgery": {
+        "name": "Cardiac Surgery"
+      },
+      "Risk Assesment": {
+        "name": "Risk Assesment"
+      },
+      "Deglutition Disorders": {
+        "name": "Deglutition Disorders"
+      },
+      "Swallowing Disorder": {
+        "name": "Swallowing Disorder"
+      },
+      "Dysphagia, Oropharyngeal": {
+        "name": "Dysphagia, Oropharyngeal"
+      },
+      "HIV Infections": {
+        "name": "HIV Infections"
+      },
+      "Critically Injured Burn Patients": {
+        "name": "Critically Injured Burn Patients"
+      },
+      "Migraine Headaches": {
+        "name": "Migraine Headaches"
+      },
+      "Breathing Techniques": {
+        "name": "Breathing Techniques"
+      },
+      "State Key Laboratory of Respiratory Disease": {
+        "name": "State Key Laboratory of Respiratory Disease"
+      },
+      "Multiple Myeloma": {
+        "name": "Multiple Myeloma"
+      },
+      "Knee Osteoarthritis": {
+        "name": "Knee Osteoarthritis"
+      },
+      "Ewing's Sarcoma": {
+        "name": "Ewing's Sarcoma"
+      },
+      "Neuroblastoma": {
+        "name": "Neuroblastoma"
+      },
+      "Rhabdomyosarcoma": {
+        "name": "Rhabdomyosarcoma"
+      },
+      "Comparison Between Ultrasound and Clinical Measurements": {
+        "name": "Comparison Between Ultrasound and Clinical Measurements"
+      },
+      "Overactive Bladder": {
+        "name": "Overactive Bladder"
+      },
+      "Acute Myeloid Leukemia": {
+        "name": "Acute Myeloid Leukemia"
+      },
+      "de Novo Myelodysplastic Syndrome": {
+        "name": "de Novo Myelodysplastic Syndrome"
+      },
+      "Myelodysplastic Syndrome": {
+        "name": "Myelodysplastic Syndrome"
+      },
+      "Secondary Acute Myeloid Leukemia": {
+        "name": "Secondary Acute Myeloid Leukemia"
+      },
+      "Secondary Myelodysplastic Syndrome": {
+        "name": "Secondary Myelodysplastic Syndrome"
+      },
+      "Type 2 Diabetes Mellitus": {
+        "name": "Type 2 Diabetes Mellitus"
+      },
+      "Laparoscopic Gynecologic Surgery": {
+        "name": "Laparoscopic Gynecologic Surgery"
+      },
+      "Primary Immune Deficiency Disorder": {
+        "name": "Primary Immune Deficiency Disorder"
+      },
+      "Ulcerative Colitis": {
+        "name": "Ulcerative Colitis"
+      },
+      "Sexual Dysfunction": {
+        "name": "Sexual Dysfunction"
+      },
+      "Pelvic Floor Disorders": {
+        "name": "Pelvic Floor Disorders"
+      },
+      "Gynecologic Cancer": {
+        "name": "Gynecologic Cancer"
+      },
+      "Incidence of Junctional Rhythm": {
+        "name": "Incidence of Junctional Rhythm"
+      },
+      "Cardiovascular Diseases": {
+        "name": "Cardiovascular Diseases"
+      },
+      "Coronary Disease": {
+        "name": "Coronary Disease"
+      },
+      "Heart Diseases": {
+        "name": "Heart Diseases"
+      },
+      "Implementation of a Chronic Disease Management Programme": {
+        "name": "Implementation of a Chronic Disease Management Programme"
+      },
+      "COPD": {
+        "name": "COPD"
+      },
+      "Tardive Dyskinesia": {
+        "name": "Tardive Dyskinesia"
+      },
+      "Overactive Bladder (OAB)": {
+        "name": "Overactive Bladder (OAB)"
+      },
+      "Stage III Esophageal Squamous Cell Carcinoma": {
+        "name": "Stage III Esophageal Squamous Cell Carcinoma"
+      },
+      "Stage II Esophageal Squamous Cell Carcinoma": {
+        "name": "Stage II Esophageal Squamous Cell Carcinoma"
+      },
+      "Preterm Birth Complication": {
+        "name": "Preterm Birth Complication"
+      },
+      "Spine Osteoarthritis": {
+        "name": "Spine Osteoarthritis"
+      },
+      "Spa Resorts": {
+        "name": "Spa Resorts"
+      },
+      "Sepsis": {
+        "name": "Sepsis"
+      },
+      "Ivabradine": {
+        "name": "Ivabradine"
+      },
+      "Hemodynamics": {
+        "name": "Hemodynamics"
+      },
+      "Heart Rate Control": {
+        "name": "Heart Rate Control"
+      },
+      "Multiple Sclerosis": {
+        "name": "Multiple Sclerosis"
+      },
+      "Hip": {
+        "name": "Hip"
+      },
+      "Diabetes": {
+        "name": "Diabetes"
+      },
+      "Pediatric Disorder": {
+        "name": "Pediatric Disorder"
+      },
+      "Head and Neck Cancer": {
+        "name": "Head and Neck Cancer"
+      },
+      "Hypoxia": {
+        "name": "Hypoxia"
+      },
+      "Altitude Sickness": {
+        "name": "Altitude Sickness"
+      },
+      "Tolerance": {
+        "name": "Tolerance"
+      },
+      "Coronavirus Disease 2019": {
+        "name": "Coronavirus Disease 2019"
+      },
+      "Stroke": {
+        "name": "Stroke"
+      },
+      "Acute Myocardial Infarction": {
+        "name": "Acute Myocardial Infarction"
+      },
+      "Myelodysplastic Syndromes": {
+        "name": "Myelodysplastic Syndromes"
+      },
+      "Breast Cancer Female": {
+        "name": "Breast Cancer Female"
+      },
+      "Exercise Addiction": {
+        "name": "Exercise Addiction"
+      },
+      "Rheumatoid Arthritis": {
+        "name": "Rheumatoid Arthritis"
+      },
+      "Pneumonia, Viral": {
+        "name": "Pneumonia, Viral"
+      },
+      "Pneumonia, Ventilator-Associated": {
+        "name": "Pneumonia, Ventilator-Associated"
+      },
+      "Attention Deficit Hyperactivity Disorder (ADHD)": {
+        "name": "Attention Deficit Hyperactivity Disorder (ADHD)"
+      },
+      "Li-Fraumeni Syndrome": {
+        "name": "Li-Fraumeni Syndrome"
+      },
+      "Self Injurious Behavior": {
+        "name": "Self Injurious Behavior"
+      },
+      "Self Injurious Behavior Without Suicidal Intent": {
+        "name": "Self Injurious Behavior Without Suicidal Intent"
+      },
+      "Knee Osteoarthrosis": {
+        "name": "Knee Osteoarthrosis"
+      },
+      "Healthy": {
+        "name": "Healthy"
+      },
+      "COVID-19": {
+        "name": "COVID-19"
+      },
+      "Fetal Heartbeat Tracings": {
+        "name": "Fetal Heartbeat Tracings"
+      },
+      "Urinary Retention": {
+        "name": "Urinary Retention"
+      },
+      "Stress Urinary Incontinence": {
+        "name": "Stress Urinary Incontinence"
+      },
+      "Fibromyalgia": {
+        "name": "Fibromyalgia"
+      },
+      "Pain": {
+        "name": "Pain"
+      },
+      "Change of Transit or Circulation": {
+        "name": "Change of Transit or Circulation"
+      },
+      "Obesity": {
+        "name": "Obesity"
+      },
+      "Invasive Pneumococcal Disease": {
+        "name": "Invasive Pneumococcal Disease"
+      },
+      "Metabolic Syndrome": {
+        "name": "Metabolic Syndrome"
+      },
+      "Polycystic Ovary Syndrome": {
+        "name": "Polycystic Ovary Syndrome"
+      }
+    },
+    "Sponsor": {
+      "Suleymaniye Birth And Women's Health Education And Research Hospital": {
+        "name": "Suleymaniye Birth And Women's Health Education And Research Hospital"
+      },
+      "Bagcilar Training and Research Hospital": {
+        "name": "Bagcilar Training and Research Hospital"
+      },
+      "Oslo University Hospital": {
+        "name": "Oslo University Hospital"
+      },
+      "Allotex, Inc.": {
+        "name": "Allotex, Inc."
+      },
+      "Norwegian Breast Cancer Group": {
+        "name": "Norwegian Breast Cancer Group"
+      },
+      "Universidad de Murcia": {
+        "name": "Universidad de Murcia"
+      },
+      "University of Luebeck": {
+        "name": "University of Luebeck"
+      },
+      "Massachusetts General Hospital": {
+        "name": "Massachusetts General Hospital"
+      },
+      "Everest Medicines (Singapore) Pte. Ltd.": {
+        "name": "Everest Medicines (Singapore) Pte. Ltd."
+      },
+      "Yuzuncu Yil University": {
+        "name": "Yuzuncu Yil University"
+      },
+      "Shanghai 10th People's Hospital": {
+        "name": "Shanghai 10th People's Hospital"
+      },
+      "UNC Lineberger Comprehensive Cancer Center": {
+        "name": "UNC Lineberger Comprehensive Cancer Center"
+      },
+      "Aventis Pharmaceuticals": {
+        "name": "Aventis Pharmaceuticals"
+      },
+      "National Cancer Institute (NCI)": {
+        "name": "National Cancer Institute (NCI)"
+      },
+      "Hacettepe University": {
+        "name": "Hacettepe University"
+      },
+      "Centro Hospitalar de Entre o Douro e Vouga": {
+        "name": "Centro Hospitalar de Entre o Douro e Vouga"
+      },
+      "National Institute of Allergy and Infectious Diseases (NIAID)": {
+        "name": "National Institute of Allergy and Infectious Diseases (NIAID)"
+      },
+      "HIV Vaccine Trials Network": {
+        "name": "HIV Vaccine Trials Network"
+      },
+      "IPPOX Foundation": {
+        "name": "IPPOX Foundation"
+      },
+      "EuroVacc Foundation": {
+        "name": "EuroVacc Foundation"
+      },
+      "Global Solutions for Infectious Diseases (GSID)": {
+        "name": "Global Solutions for Infectious Diseases (GSID)"
+      },
+      "Wake Forest University": {
+        "name": "Wake Forest University"
+      },
+      "United States Department of Defense": {
+        "name": "United States Department of Defense"
+      },
+      "Washington University School of Medicine": {
+        "name": "Washington University School of Medicine"
+      },
+      "University of North Carolina, Chapel Hill": {
+        "name": "University of North Carolina, Chapel Hill"
+      },
+      "Dokuz Eylul University": {
+        "name": "Dokuz Eylul University"
+      },
+      "The First Affiliated Hospital of Guangzhou Medical University": {
+        "name": "The First Affiliated Hospital of Guangzhou Medical University"
+      },
+      "PETHEMA Foundation": {
+        "name": "PETHEMA Foundation"
+      },
+      "Riphah International University": {
+        "name": "Riphah International University"
+      },
+      "Rambam Health Care Campus": {
+        "name": "Rambam Health Care Campus"
+      },
+      "Pfizer": {
+        "name": "Pfizer"
+      },
+      "University of Chicago": {
+        "name": "University of Chicago"
+      },
+      "Tehran University of Medical Sciences": {
+        "name": "Tehran University of Medical Sciences"
+      },
+      "Obstetrics & Gynecology Hospital of Fudan University": {
+        "name": "Obstetrics & Gynecology Hospital of Fudan University"
+      },
+      "University Hospital, Caen": {
+        "name": "University Hospital, Caen"
+      },
+      "Abivax S.A.": {
+        "name": "Abivax S.A."
+      },
+      "Duke University": {
+        "name": "Duke University"
+      },
+      "University Hospital, Clermont-Ferrand": {
+        "name": "University Hospital, Clermont-Ferrand"
+      },
+      "National Heart, Lung, and Blood Institute (NHLBI)": {
+        "name": "National Heart, Lung, and Blood Institute (NHLBI)"
+      },
+      "University of Aarhus": {
+        "name": "University of Aarhus"
+      },
+      "Research Unit for General Practice, Aarhus University": {
+        "name": "Research Unit for General Practice, Aarhus University"
+      },
+      "Ringkoebing-Skjern Municipality, Denmark.": {
+        "name": "Ringkoebing-Skjern Municipality, Denmark."
+      },
+      "Region MidtJylland Denmark": {
+        "name": "Region MidtJylland Denmark"
+      },
+      "Beersheva Mental Health Center": {
+        "name": "Beersheva Mental Health Center"
+      },
+      "Stanley Medical Research Institute": {
+        "name": "Stanley Medical Research Institute"
+      },
+      "Astellas Pharma Singapore Pte. Ltd.": {
+        "name": "Astellas Pharma Singapore Pte. Ltd."
+      },
+      "The First Affiliated Hospital of Henan University of Science and Technology": {
+        "name": "The First Affiliated Hospital of Henan University of Science and Technology"
+      },
+      "Fondazione Policlinico Universitario Agostino Gemelli IRCCS": {
+        "name": "Fondazione Policlinico Universitario Agostino Gemelli IRCCS"
+      },
+      "University of Rzeszow": {
+        "name": "University of Rzeszow"
+      },
+      "Second Affiliated Hospital of Guangzhou Medical University": {
+        "name": "Second Affiliated Hospital of Guangzhou Medical University"
+      },
+      "The Third Affiliated Hospital of Guangzhou Medical University": {
+        "name": "The Third Affiliated Hospital of Guangzhou Medical University"
+      },
+      "Genzyme, a Sanofi Company": {
+        "name": "Genzyme, a Sanofi Company"
+      },
+      "The Affiliated Hospital of Qingdao University": {
+        "name": "The Affiliated Hospital of Qingdao University"
+      },
+      "Centre Hospitalier Universitaire de la R\u00e9union": {
+        "name": "Centre Hospitalier Universitaire de la R\u00e9union"
+      },
+      "University of California, Irvine": {
+        "name": "University of California, Irvine"
+      },
+      "Sanofi": {
+        "name": "Sanofi"
+      },
+      "Jozef Stefan Institute": {
+        "name": "Jozef Stefan Institute"
+      },
+      "University of Ljubljana School of Medicine, Slovenia": {
+        "name": "University of Ljubljana School of Medicine, Slovenia"
+      },
+      "University Medical Centre Ljubljana": {
+        "name": "University Medical Centre Ljubljana"
+      },
+      "University of Lausanne": {
+        "name": "University of Lausanne"
+      },
+      "University of Lyon": {
+        "name": "University of Lyon"
+      },
+      "Lancaster University": {
+        "name": "Lancaster University"
+      },
+      "University of Ljubljana": {
+        "name": "University of Ljubljana"
+      },
+      "University Hospital, Bordeaux": {
+        "name": "University Hospital, Bordeaux"
+      },
+      "Memorial Sloan Kettering Cancer Center": {
+        "name": "Memorial Sloan Kettering Cancer Center"
+      },
+      "M.D. Anderson Cancer Center": {
+        "name": "M.D. Anderson Cancer Center"
+      },
+      "Columbia University": {
+        "name": "Columbia University"
+      },
+      "Karyopharm Therapeutics Inc": {
+        "name": "Karyopharm Therapeutics Inc"
+      },
+      "University of Nove de Julho": {
+        "name": "University of Nove de Julho"
+      },
+      "Bristol-Myers Squibb": {
+        "name": "Bristol-Myers Squibb"
+      },
+      "University of California, San Diego": {
+        "name": "University of California, San Diego"
+      },
+      "The Organization of Teratology Information Specialists": {
+        "name": "The Organization of Teratology Information Specialists"
+      },
+      "ZhiYong Peng": {
+        "name": "ZhiYong Peng"
+      },
+      "Tuohua Biological Technology Co. Ltd": {
+        "name": "Tuohua Biological Technology Co. Ltd"
+      },
+      "JJ JIMENEZ-REJANO": {
+        "name": "JJ JIMENEZ-REJANO"
+      },
+      "University of Haifa": {
+        "name": "University of Haifa"
+      },
+      "Psychological and Counseling Services (SHEFI)": {
+        "name": "Psychological and Counseling Services (SHEFI)"
+      },
+      "Chengdu Sport University": {
+        "name": "Chengdu Sport University"
+      },
+      "AstraZeneca": {
+        "name": "AstraZeneca"
+      },
+      "Assistance Publique - H\u00f4pitaux de Paris": {
+        "name": "Assistance Publique - H\u00f4pitaux de Paris"
+      },
+      "URC-CIC Paris Descartes Necker Cochin": {
+        "name": "URC-CIC Paris Descartes Necker Cochin"
+      },
+      "Tel-Aviv Sourasky Medical Center": {
+        "name": "Tel-Aviv Sourasky Medical Center"
+      },
+      "CHU de Quebec-Universite Laval": {
+        "name": "CHU de Quebec-Universite Laval"
+      },
+      "Cairo University": {
+        "name": "Cairo University"
+      },
+      "University of Minnesota": {
+        "name": "University of Minnesota"
+      },
+      "Maastricht University Medical Center": {
+        "name": "Maastricht University Medical Center"
+      },
+      "National Taiwan University Hospital": {
+        "name": "National Taiwan University Hospital"
+      },
+      "National Science and Technology Council, Taiwan": {
+        "name": "National Science and Technology Council, Taiwan"
+      },
+      "Mayo Clinic": {
+        "name": "Mayo Clinic"
+      },
+      "Johns Hopkins": {
+        "name": "Johns Hopkins"
+      }
+    },
+    "Intervention": {
+      "doppler ultrasonography": {
+        "name": "doppler ultrasonography"
+      },
+      "Volar plate": {
+        "name": "Volar plate"
+      },
+      "TCA Intrastromal Inlay": {
+        "name": "TCA Intrastromal Inlay"
+      },
+      "Paclitaxel weekly in combination with capecitabine": {
+        "name": "Paclitaxel weekly in combination with capecitabine"
+      },
+      "Docetaxel every 3 week in combination with capecitabine": {
+        "name": "Docetaxel every 3 week in combination with capecitabine"
+      },
+      "laser therapy After implant surgery, laser therapy (LLLT) was applied": {
+        "name": "laser therapy After implant surgery, laser therapy (LLLT) was applied"
+      },
+      "SHAM": {
+        "name": "SHAM"
+      },
+      "0.5mg intraocular Ranibizumab (Lucentis)": {
+        "name": "0.5mg intraocular Ranibizumab (Lucentis)"
+      },
+      "risperidone (Risperdal)": {
+        "name": "risperidone (Risperdal)"
+      },
+      "olanzapine (Zyprexa)": {
+        "name": "olanzapine (Zyprexa)"
+      },
+      "PTX-COVID19-B": {
+        "name": "PTX-COVID19-B"
+      },
+      "Vaxzevria\u00ae": {
+        "name": "Vaxzevria\u00ae"
+      },
+      "Cartoon-printed band application": {
+        "name": "Cartoon-printed band application"
+      },
+      "Standard band application": {
+        "name": "Standard band application"
+      },
+      "trans-rectal to perform the prostate biopsy": {
+        "name": "trans-rectal to perform the prostate biopsy"
+      },
+      "trans-perineal to perform the prostate biopsy": {
+        "name": "trans-perineal to perform the prostate biopsy"
+      },
+      "carboplatin": {
+        "name": "carboplatin"
+      },
+      "docetaxel": {
+        "name": "docetaxel"
+      },
+      "rhIL-15": {
+        "name": "rhIL-15"
+      },
+      "Avelumab": {
+        "name": "Avelumab"
+      },
+      "Clinical pharmacist's recommendation to physicians about drug related problems": {
+        "name": "Clinical pharmacist's recommendation to physicians about drug related problems"
+      },
+      "FEES": {
+        "name": "FEES"
+      },
+      "DNA-HIV-PT123 vaccine": {
+        "name": "DNA-HIV-PT123 vaccine"
+      },
+      "NYVAC-HIV-PT1 vaccine": {
+        "name": "NYVAC-HIV-PT1 vaccine"
+      },
+      "NYVAC-HIV-PT4 vaccine": {
+        "name": "NYVAC-HIV-PT4 vaccine"
+      },
+      "AIDSVAX B/E vaccine": {
+        "name": "AIDSVAX B/E vaccine"
+      },
+      "Placebo for DNA/NYVAC/AIDSVAX": {
+        "name": "Placebo for DNA/NYVAC/AIDSVAX"
+      },
+      "Standardized Rehabilitation Therapy": {
+        "name": "Standardized Rehabilitation Therapy"
+      },
+      "breathing techniques": {
+        "name": "breathing techniques"
+      },
+      "noninvasive mechanical ventilation": {
+        "name": "noninvasive mechanical ventilation"
+      },
+      "Melphalan/Prednisone/Velcade": {
+        "name": "Melphalan/Prednisone/Velcade"
+      },
+      "Thalidomide/Prednisone/Velcade": {
+        "name": "Thalidomide/Prednisone/Velcade"
+      },
+      "Active Release Technique": {
+        "name": "Active Release Technique"
+      },
+      "Bent leg raise": {
+        "name": "Bent leg raise"
+      },
+      "ADR-529": {
+        "name": "ADR-529"
+      },
+      "Topotecan": {
+        "name": "Topotecan"
+      },
+      "G-CSF": {
+        "name": "G-CSF"
+      },
+      "US depth measurements": {
+        "name": "US depth measurements"
+      },
+      "Fesoterodine": {
+        "name": "Fesoterodine"
+      },
+      "Your Way": {
+        "name": "Your Way"
+      },
+      "Laboratory Biomarker Analysis": {
+        "name": "Laboratory Biomarker Analysis"
+      },
+      "Selinexor": {
+        "name": "Selinexor"
+      },
+      "insulin glargine": {
+        "name": "insulin glargine"
+      },
+      "Insulin NPH": {
+        "name": "Insulin NPH"
+      },
+      "Sevoflurane": {
+        "name": "Sevoflurane"
+      },
+      "Propofol": {
+        "name": "Propofol"
+      },
+      "Internal Medicine consultation": {
+        "name": "Internal Medicine consultation"
+      },
+      "ABX464": {
+        "name": "ABX464"
+      },
+      "Integrated Physical Therapy and Coping Skills Training": {
+        "name": "Integrated Physical Therapy and Coping Skills Training"
+      },
+      "Active implementation of a guideline for chronic disease": {
+        "name": "Active implementation of a guideline for chronic disease"
+      },
+      "piracetam": {
+        "name": "piracetam"
+      },
+      "mirabegron": {
+        "name": "mirabegron"
+      },
+      "solifenacin": {
+        "name": "solifenacin"
+      },
+      "darifenacin": {
+        "name": "darifenacin"
+      },
+      "imidafenacin": {
+        "name": "imidafenacin"
+      },
+      "tolterodine": {
+        "name": "tolterodine"
+      },
+      "oxybutynin": {
+        "name": "oxybutynin"
+      },
+      "trospium": {
+        "name": "trospium"
+      },
+      "fesoterodine": {
+        "name": "fesoterodine"
+      },
+      "propiverine": {
+        "name": "propiverine"
+      },
+      "Megestrol\uff08Yining\uff09": {
+        "name": "Megestrol\uff08Yining\uff09"
+      },
+      "radiotherapy": {
+        "name": "radiotherapy"
+      },
+      "chemotherapy": {
+        "name": "chemotherapy"
+      },
+      "Weaning from the incubator to open coat at a weight greater than or equal to 1400 grams": {
+        "name": "Weaning from the incubator to open coat at a weight greater than or equal to 1400 grams"
+      },
+      "Comprehensive physiotherapy including balneotherapy and filling questionaire": {
+        "name": "Comprehensive physiotherapy including balneotherapy and filling questionaire"
+      },
+      "Comprehensive physiotherapy without balneotherapy and filling questionaire": {
+        "name": "Comprehensive physiotherapy without balneotherapy and filling questionaire"
+      },
+      "No intervention, only filling questionaire": {
+        "name": "No intervention, only filling questionaire"
+      },
+      "Ivabradine": {
+        "name": "Ivabradine"
+      },
+      "Teriflunomide": {
+        "name": "Teriflunomide"
+      },
+      "Placebo": {
+        "name": "Placebo"
+      },
+      "Intrawound administration of vancomycin after closure of the arthrotomy": {
+        "name": "Intrawound administration of vancomycin after closure of the arthrotomy"
+      },
+      "Oxaliplatin": {
+        "name": "Oxaliplatin"
+      },
+      "Radiation": {
+        "name": "Radiation"
+      },
+      "Graded exercise testing": {
+        "name": "Graded exercise testing"
+      },
+      "Resting testing": {
+        "name": "Resting testing"
+      },
+      "selinexor (KPT-330)": {
+        "name": "selinexor (KPT-330)"
+      },
+      "Rehabilitation, exercise": {
+        "name": "Rehabilitation, exercise"
+      },
+      "No Interventions": {
+        "name": "No Interventions"
+      },
+      "UC-MSCs": {
+        "name": "UC-MSCs"
+      },
+      "Procedure: craniosacral therapy techniques.": {
+        "name": "Procedure: craniosacral therapy techniques."
+      },
+      "Placebo Group": {
+        "name": "Placebo Group"
+      },
+      "Metformin": {
+        "name": "Metformin"
+      },
+      "Cutting Down Program - a three-month cognitive-behavioral psychotherapy focused on reducing self-injury urges and behaviors in adolescents": {
+        "name": "Cutting Down Program - a three-month cognitive-behavioral psychotherapy focused on reducing self-injury urges and behaviors in adolescents"
+      },
+      "Platelet-Rich Plasma": {
+        "name": "Platelet-Rich Plasma"
+      },
+      "Isometric Contractions of Quadriceps": {
+        "name": "Isometric Contractions of Quadriceps"
+      },
+      "Platelet-Rich Plasma Combined with Isometric Contractions of Quadriceps": {
+        "name": "Platelet-Rich Plasma Combined with Isometric Contractions of Quadriceps"
+      },
+      "Control": {
+        "name": "Control"
+      },
+      "Daptomycin": {
+        "name": "Daptomycin"
+      },
+      "Remdesivir": {
+        "name": "Remdesivir"
+      },
+      "Scalp electrode,": {
+        "name": "Scalp electrode,"
+      },
+      "Fetal doppler": {
+        "name": "Fetal doppler"
+      },
+      "EUM": {
+        "name": "EUM"
+      },
+      "Tamsulosin Hydrochloride 0.4 MG": {
+        "name": "Tamsulosin Hydrochloride 0.4 MG"
+      },
+      "Placebo oral capsule": {
+        "name": "Placebo oral capsule"
+      },
+      "Foley catheter": {
+        "name": "Foley catheter"
+      },
+      "Kegel exercises": {
+        "name": "Kegel exercises"
+      },
+      "soluble wheat bran fibre": {
+        "name": "soluble wheat bran fibre"
+      },
+      "7-valent pneumococcal conjugated vaccine": {
+        "name": "7-valent pneumococcal conjugated vaccine"
+      },
+      "Metformin 500mg": {
+        "name": "Metformin 500mg"
+      },
+      "Metformin Extended Release": {
+        "name": "Metformin Extended Release"
+      }
+    },
+    "Phase": {
+      "Not Applicable": {
+        "name": "Not Applicable"
+      },
+      "NA": {
+        "name": "NA"
+      },
+      "PHASE2, PHASE3": {
+        "name": "PHASE2, PHASE3"
+      },
+      "PHASE4": {
+        "name": "PHASE4"
+      },
+      "PHASE3": {
+        "name": "PHASE3"
+      },
+      "PHASE2": {
+        "name": "PHASE2"
+      },
+      "PHASE1": {
+        "name": "PHASE1"
+      },
+      "EARLY_PHASE1": {
+        "name": "EARLY_PHASE1"
+      },
+      "Phase 3": {
+        "name": "Phase 3"
+      },
+      "Phase 2": {
+        "name": "Phase 2"
+      }
+    }
+  },
+  "relationships": [
+    {
+      "from": "NCT02393235",
+      "type": "TRIAL_HAS_PHASE",
+      "to": "Not Applicable",
+      "target_type": "Phase"
+    },
+    {
+      "from": "NCT02393235",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Infertility",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT02393235",
+      "type": "TRIAL_HAS_SPONSOR",
+      "to": "Suleymaniye Birth And Women's Health Education And Research Hospital",
+      "target_type": "Sponsor"
+    },
+    {
+      "from": "NCT02393235",
+      "type": "TRIAL_HAS_SPONSOR",
+      "to": "Bagcilar Training and Research Hospital",
+      "target_type": "Sponsor"
+    },
+    {
+      "from": "NCT02393235",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "doppler ultrasonography",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT02336035",
+      "type": "TRIAL_HAS_PHASE",
+      "to": "NA",
+      "target_type": "Phase"
+    },
+    {
+      "from": "NCT02336035",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Distal Radius Fracture",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT02336035",
+      "type": "TRIAL_HAS_SPONSOR",
+      "to": "Oslo University Hospital",
+      "target_type": "Sponsor"
+    },
+    {
+      "from": "NCT02336035",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "Volar plate",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT03671135",
+      "type": "TRIAL_HAS_PHASE",
+      "to": "NA",
+      "target_type": "Phase"
+    },
+    {
+      "from": "NCT03671135",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Presbyopia",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT03671135",
+      "type": "TRIAL_HAS_SPONSOR",
+      "to": "Allotex, Inc.",
+      "target_type": "Sponsor"
+    },
+    {
+      "from": "NCT03671135",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "TCA Intrastromal Inlay",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT00201435",
+      "type": "TRIAL_HAS_PHASE",
+      "to": "PHASE2, PHASE3",
+      "target_type": "Phase"
+    },
+    {
+      "from": "NCT00201435",
+      "type": "TRIAL_USES_DRUG",
+      "to": "Paclitaxel weekly in combination with capecitabine",
+      "target_type": "Drug"
+    },
+    {
+      "from": "NCT00201435",
+      "type": "TRIAL_USES_DRUG",
+      "to": "Docetaxel every 3 week in combination with capecitabine",
+      "target_type": "Drug"
+    },
+    {
+      "from": "NCT00201435",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Breast Neoplasm",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT00201435",
+      "type": "TRIAL_HAS_SPONSOR",
+      "to": "Norwegian Breast Cancer Group",
+      "target_type": "Sponsor"
+    },
+    {
+      "from": "NCT00201435",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "Paclitaxel weekly in combination with capecitabine",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT00201435",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "Docetaxel every 3 week in combination with capecitabine",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT06535035",
+      "type": "TRIAL_HAS_PHASE",
+      "to": "NA",
+      "target_type": "Phase"
+    },
+    {
+      "from": "NCT06535035",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Dental Pain and Sensation Disorder",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT06535035",
+      "type": "TRIAL_HAS_SPONSOR",
+      "to": "Universidad de Murcia",
+      "target_type": "Sponsor"
+    },
+    {
+      "from": "NCT06535035",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "laser therapy After implant surgery, laser therapy (LLLT) was applied",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT06535035",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "SHAM",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT01370135",
+      "type": "TRIAL_HAS_PHASE",
+      "to": "NA",
+      "target_type": "Phase"
+    },
+    {
+      "from": "NCT01370135",
+      "type": "TRIAL_USES_DRUG",
+      "to": "0.5mg intraocular Ranibizumab (Lucentis)",
+      "target_type": "Drug"
+    },
+    {
+      "from": "NCT01370135",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Neovascular Glaucoma",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT01370135",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Rubeosis",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT01370135",
+      "type": "TRIAL_HAS_SPONSOR",
+      "to": "University of Luebeck",
+      "target_type": "Sponsor"
+    },
+    {
+      "from": "NCT01370135",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "0.5mg intraocular Ranibizumab (Lucentis)",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT00181935",
+      "type": "TRIAL_HAS_PHASE",
+      "to": "PHASE4",
+      "target_type": "Phase"
+    },
+    {
+      "from": "NCT00181935",
+      "type": "TRIAL_USES_DRUG",
+      "to": "risperidone (Risperdal)",
+      "target_type": "Drug"
+    },
+    {
+      "from": "NCT00181935",
+      "type": "TRIAL_USES_DRUG",
+      "to": "olanzapine (Zyprexa)",
+      "target_type": "Drug"
+    },
+    {
+      "from": "NCT00181935",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Bipolar Disorder",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT00181935",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Mania",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT00181935",
+      "type": "TRIAL_HAS_SPONSOR",
+      "to": "Massachusetts General Hospital",
+      "target_type": "Sponsor"
+    },
+    {
+      "from": "NCT00181935",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "risperidone (Risperdal)",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT00181935",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "olanzapine (Zyprexa)",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT05534035",
+      "type": "TRIAL_HAS_PHASE",
+      "to": "PHASE3",
+      "target_type": "Phase"
+    },
+    {
+      "from": "NCT05534035",
+      "type": "TRIAL_USES_DRUG",
+      "to": "PTX-COVID19-B",
+      "target_type": "Drug"
+    },
+    {
+      "from": "NCT05534035",
+      "type": "TRIAL_USES_DRUG",
+      "to": "Vaxzevria\u00ae",
+      "target_type": "Drug"
+    },
+    {
+      "from": "NCT05534035",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "SARS-CoV-2 Infection",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT05534035",
+      "type": "TRIAL_HAS_SPONSOR",
+      "to": "Everest Medicines (Singapore) Pte. Ltd.",
+      "target_type": "Sponsor"
+    },
+    {
+      "from": "NCT05534035",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "PTX-COVID19-B",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT05534035",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "Vaxzevria\u00ae",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT07313735",
+      "type": "TRIAL_HAS_PHASE",
+      "to": "NA",
+      "target_type": "Phase"
+    },
+    {
+      "from": "NCT07313735",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Burns",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT07313735",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Pain, Procedural",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT07313735",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Stress, Psychological",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT07313735",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Fear",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT07313735",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Child",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT07313735",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Bandages",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT07313735",
+      "type": "TRIAL_HAS_SPONSOR",
+      "to": "Yuzuncu Yil University",
+      "target_type": "Sponsor"
+    },
+    {
+      "from": "NCT07313735",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "Cartoon-printed band application",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT07313735",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "Standard band application",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT01849835",
+      "type": "TRIAL_HAS_PHASE",
+      "to": "NA",
+      "target_type": "Phase"
+    },
+    {
+      "from": "NCT01849835",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Complication",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT01849835",
+      "type": "TRIAL_HAS_SPONSOR",
+      "to": "Shanghai 10th People's Hospital",
+      "target_type": "Sponsor"
+    },
+    {
+      "from": "NCT01849835",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "trans-rectal to perform the prostate biopsy",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT01849835",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "trans-perineal to perform the prostate biopsy",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT00280735",
+      "type": "TRIAL_HAS_PHASE",
+      "to": "PHASE2",
+      "target_type": "Phase"
+    },
+    {
+      "from": "NCT00280735",
+      "type": "TRIAL_USES_DRUG",
+      "to": "carboplatin",
+      "target_type": "Drug"
+    },
+    {
+      "from": "NCT00280735",
+      "type": "TRIAL_USES_DRUG",
+      "to": "docetaxel",
+      "target_type": "Drug"
+    },
+    {
+      "from": "NCT00280735",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Lung Cancer",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT00280735",
+      "type": "TRIAL_HAS_SPONSOR",
+      "to": "UNC Lineberger Comprehensive Cancer Center",
+      "target_type": "Sponsor"
+    },
+    {
+      "from": "NCT00280735",
+      "type": "TRIAL_HAS_SPONSOR",
+      "to": "Aventis Pharmaceuticals",
+      "target_type": "Sponsor"
+    },
+    {
+      "from": "NCT00280735",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "carboplatin",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT00280735",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "docetaxel",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT03905135",
+      "type": "TRIAL_HAS_PHASE",
+      "to": "PHASE1",
+      "target_type": "Phase"
+    },
+    {
+      "from": "NCT03905135",
+      "type": "TRIAL_USES_DRUG",
+      "to": "rhIL-15",
+      "target_type": "Drug"
+    },
+    {
+      "from": "NCT03905135",
+      "type": "TRIAL_USES_DRUG",
+      "to": "Avelumab",
+      "target_type": "Drug"
+    },
+    {
+      "from": "NCT03905135",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Peripheral T-cell Lymphoma NOS",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT03905135",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Mycosis Fungoides",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT03905135",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Sezary Syndrome",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT03905135",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Anaplastic Large Cell Lymphoma",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT03905135",
+      "type": "TRIAL_HAS_SPONSOR",
+      "to": "National Cancer Institute (NCI)",
+      "target_type": "Sponsor"
+    },
+    {
+      "from": "NCT03905135",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "rhIL-15",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT03905135",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "Avelumab",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT05210335",
+      "type": "TRIAL_HAS_PHASE",
+      "to": "NA",
+      "target_type": "Phase"
+    },
+    {
+      "from": "NCT05210335",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Drug Related Problems",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT05210335",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Clinical Pharmacy",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT05210335",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Cardiac Surgery",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT05210335",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Risk Assesment",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT05210335",
+      "type": "TRIAL_HAS_SPONSOR",
+      "to": "Hacettepe University",
+      "target_type": "Sponsor"
+    },
+    {
+      "from": "NCT05210335",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "Clinical pharmacist's recommendation to physicians about drug related problems",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT06558435",
+      "type": "TRIAL_HAS_PHASE",
+      "to": "Not Applicable",
+      "target_type": "Phase"
+    },
+    {
+      "from": "NCT06558435",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Deglutition Disorders",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT06558435",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Swallowing Disorder",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT06558435",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Dysphagia, Oropharyngeal",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT06558435",
+      "type": "TRIAL_HAS_SPONSOR",
+      "to": "Centro Hospitalar de Entre o Douro e Vouga",
+      "target_type": "Sponsor"
+    },
+    {
+      "from": "NCT06558435",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "FEES",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT01927835",
+      "type": "TRIAL_HAS_PHASE",
+      "to": "PHASE1",
+      "target_type": "Phase"
+    },
+    {
+      "from": "NCT01927835",
+      "type": "TRIAL_USES_DRUG",
+      "to": "DNA-HIV-PT123 vaccine",
+      "target_type": "Drug"
+    },
+    {
+      "from": "NCT01927835",
+      "type": "TRIAL_USES_DRUG",
+      "to": "NYVAC-HIV-PT1 vaccine",
+      "target_type": "Drug"
+    },
+    {
+      "from": "NCT01927835",
+      "type": "TRIAL_USES_DRUG",
+      "to": "NYVAC-HIV-PT4 vaccine",
+      "target_type": "Drug"
+    },
+    {
+      "from": "NCT01927835",
+      "type": "TRIAL_USES_DRUG",
+      "to": "AIDSVAX B/E vaccine",
+      "target_type": "Drug"
+    },
+    {
+      "from": "NCT01927835",
+      "type": "TRIAL_USES_DRUG",
+      "to": "Placebo for DNA/NYVAC/AIDSVAX",
+      "target_type": "Drug"
+    },
+    {
+      "from": "NCT01927835",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "HIV Infections",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT01927835",
+      "type": "TRIAL_HAS_SPONSOR",
+      "to": "National Institute of Allergy and Infectious Diseases (NIAID)",
+      "target_type": "Sponsor"
+    },
+    {
+      "from": "NCT01927835",
+      "type": "TRIAL_HAS_SPONSOR",
+      "to": "HIV Vaccine Trials Network",
+      "target_type": "Sponsor"
+    },
+    {
+      "from": "NCT01927835",
+      "type": "TRIAL_HAS_SPONSOR",
+      "to": "IPPOX Foundation",
+      "target_type": "Sponsor"
+    },
+    {
+      "from": "NCT01927835",
+      "type": "TRIAL_HAS_SPONSOR",
+      "to": "EuroVacc Foundation",
+      "target_type": "Sponsor"
+    },
+    {
+      "from": "NCT01927835",
+      "type": "TRIAL_HAS_SPONSOR",
+      "to": "Global Solutions for Infectious Diseases (GSID)",
+      "target_type": "Sponsor"
+    },
+    {
+      "from": "NCT01927835",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "DNA-HIV-PT123 vaccine",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT01927835",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "NYVAC-HIV-PT1 vaccine",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT01927835",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "NYVAC-HIV-PT4 vaccine",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT01927835",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "AIDSVAX B/E vaccine",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT01927835",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "Placebo for DNA/NYVAC/AIDSVAX",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT01866735",
+      "type": "TRIAL_HAS_PHASE",
+      "to": "NA",
+      "target_type": "Phase"
+    },
+    {
+      "from": "NCT01866735",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Critically Injured Burn Patients",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT01866735",
+      "type": "TRIAL_HAS_SPONSOR",
+      "to": "Wake Forest University",
+      "target_type": "Sponsor"
+    },
+    {
+      "from": "NCT01866735",
+      "type": "TRIAL_HAS_SPONSOR",
+      "to": "United States Department of Defense",
+      "target_type": "Sponsor"
+    },
+    {
+      "from": "NCT01866735",
+      "type": "TRIAL_HAS_SPONSOR",
+      "to": "Washington University School of Medicine",
+      "target_type": "Sponsor"
+    },
+    {
+      "from": "NCT01866735",
+      "type": "TRIAL_HAS_SPONSOR",
+      "to": "University of North Carolina, Chapel Hill",
+      "target_type": "Sponsor"
+    },
+    {
+      "from": "NCT01866735",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "Standardized Rehabilitation Therapy",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT05536635",
+      "type": "TRIAL_HAS_PHASE",
+      "to": "NA",
+      "target_type": "Phase"
+    },
+    {
+      "from": "NCT05536635",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Migraine Headaches",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT05536635",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Breathing Techniques",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT05536635",
+      "type": "TRIAL_HAS_SPONSOR",
+      "to": "Dokuz Eylul University",
+      "target_type": "Sponsor"
+    },
+    {
+      "from": "NCT05536635",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "breathing techniques",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT02817035",
+      "type": "TRIAL_HAS_PHASE",
+      "to": "NA",
+      "target_type": "Phase"
+    },
+    {
+      "from": "NCT02817035",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "State Key Laboratory of Respiratory Disease",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT02817035",
+      "type": "TRIAL_HAS_SPONSOR",
+      "to": "The First Affiliated Hospital of Guangzhou Medical University",
+      "target_type": "Sponsor"
+    },
+    {
+      "from": "NCT02817035",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "noninvasive mechanical ventilation",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT00443235",
+      "type": "TRIAL_HAS_PHASE",
+      "to": "PHASE3",
+      "target_type": "Phase"
+    },
+    {
+      "from": "NCT00443235",
+      "type": "TRIAL_USES_DRUG",
+      "to": "Melphalan/Prednisone/Velcade",
+      "target_type": "Drug"
+    },
+    {
+      "from": "NCT00443235",
+      "type": "TRIAL_USES_DRUG",
+      "to": "Thalidomide/Prednisone/Velcade",
+      "target_type": "Drug"
+    },
+    {
+      "from": "NCT00443235",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Multiple Myeloma",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT00443235",
+      "type": "TRIAL_HAS_SPONSOR",
+      "to": "PETHEMA Foundation",
+      "target_type": "Sponsor"
+    },
+    {
+      "from": "NCT00443235",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "Melphalan/Prednisone/Velcade",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT00443235",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "Thalidomide/Prednisone/Velcade",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT05058235",
+      "type": "TRIAL_HAS_PHASE",
+      "to": "NA",
+      "target_type": "Phase"
+    },
+    {
+      "from": "NCT05058235",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Knee Osteoarthritis",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT05058235",
+      "type": "TRIAL_HAS_SPONSOR",
+      "to": "Riphah International University",
+      "target_type": "Sponsor"
+    },
+    {
+      "from": "NCT05058235",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "Active Release Technique",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT05058235",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "Bent leg raise",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT00001335",
+      "type": "TRIAL_HAS_PHASE",
+      "to": "PHASE2",
+      "target_type": "Phase"
+    },
+    {
+      "from": "NCT00001335",
+      "type": "TRIAL_USES_DRUG",
+      "to": "ADR-529",
+      "target_type": "Drug"
+    },
+    {
+      "from": "NCT00001335",
+      "type": "TRIAL_USES_DRUG",
+      "to": "Topotecan",
+      "target_type": "Drug"
+    },
+    {
+      "from": "NCT00001335",
+      "type": "TRIAL_USES_DRUG",
+      "to": "G-CSF",
+      "target_type": "Drug"
+    },
+    {
+      "from": "NCT00001335",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Ewing's Sarcoma",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT00001335",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Neuroblastoma",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT00001335",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Rhabdomyosarcoma",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT00001335",
+      "type": "TRIAL_HAS_SPONSOR",
+      "to": "National Cancer Institute (NCI)",
+      "target_type": "Sponsor"
+    },
+    {
+      "from": "NCT00001335",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "ADR-529",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT00001335",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "Topotecan",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT00001335",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "G-CSF",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT01505335",
+      "type": "TRIAL_HAS_PHASE",
+      "to": "Not Applicable",
+      "target_type": "Phase"
+    },
+    {
+      "from": "NCT01505335",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Comparison Between Ultrasound and Clinical Measurements",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT01505335",
+      "type": "TRIAL_HAS_SPONSOR",
+      "to": "Rambam Health Care Campus",
+      "target_type": "Sponsor"
+    },
+    {
+      "from": "NCT01505335",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "US depth measurements",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT00943735",
+      "type": "TRIAL_HAS_PHASE",
+      "to": "Not Applicable",
+      "target_type": "Phase"
+    },
+    {
+      "from": "NCT00943735",
+      "type": "TRIAL_USES_DRUG",
+      "to": "Fesoterodine",
+      "target_type": "Drug"
+    },
+    {
+      "from": "NCT00943735",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Overactive Bladder",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT00943735",
+      "type": "TRIAL_HAS_SPONSOR",
+      "to": "Pfizer",
+      "target_type": "Sponsor"
+    },
+    {
+      "from": "NCT00943735",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "Fesoterodine",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT00943735",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "Your Way",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT02485535",
+      "type": "TRIAL_HAS_PHASE",
+      "to": "PHASE1",
+      "target_type": "Phase"
+    },
+    {
+      "from": "NCT02485535",
+      "type": "TRIAL_USES_DRUG",
+      "to": "Selinexor",
+      "target_type": "Drug"
+    },
+    {
+      "from": "NCT02485535",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Acute Myeloid Leukemia",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT02485535",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "de Novo Myelodysplastic Syndrome",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT02485535",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Myelodysplastic Syndrome",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT02485535",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Secondary Acute Myeloid Leukemia",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT02485535",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Secondary Myelodysplastic Syndrome",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT02485535",
+      "type": "TRIAL_HAS_SPONSOR",
+      "to": "University of Chicago",
+      "target_type": "Sponsor"
+    },
+    {
+      "from": "NCT02485535",
+      "type": "TRIAL_HAS_SPONSOR",
+      "to": "National Cancer Institute (NCI)",
+      "target_type": "Sponsor"
+    },
+    {
+      "from": "NCT02485535",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "Laboratory Biomarker Analysis",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT02485535",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "Selinexor",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT01832935",
+      "type": "TRIAL_HAS_PHASE",
+      "to": "PHASE4",
+      "target_type": "Phase"
+    },
+    {
+      "from": "NCT01832935",
+      "type": "TRIAL_USES_DRUG",
+      "to": "insulin glargine",
+      "target_type": "Drug"
+    },
+    {
+      "from": "NCT01832935",
+      "type": "TRIAL_USES_DRUG",
+      "to": "Insulin NPH",
+      "target_type": "Drug"
+    },
+    {
+      "from": "NCT01832935",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Type 2 Diabetes Mellitus",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT01832935",
+      "type": "TRIAL_HAS_SPONSOR",
+      "to": "Tehran University of Medical Sciences",
+      "target_type": "Sponsor"
+    },
+    {
+      "from": "NCT01832935",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "insulin glargine",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT01832935",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "Insulin NPH",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT03498235",
+      "type": "TRIAL_HAS_PHASE",
+      "to": "EARLY_PHASE1",
+      "target_type": "Phase"
+    },
+    {
+      "from": "NCT03498235",
+      "type": "TRIAL_USES_DRUG",
+      "to": "Sevoflurane",
+      "target_type": "Drug"
+    },
+    {
+      "from": "NCT03498235",
+      "type": "TRIAL_USES_DRUG",
+      "to": "Propofol",
+      "target_type": "Drug"
+    },
+    {
+      "from": "NCT03498235",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Laparoscopic Gynecologic Surgery",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT03498235",
+      "type": "TRIAL_HAS_SPONSOR",
+      "to": "Obstetrics & Gynecology Hospital of Fudan University",
+      "target_type": "Sponsor"
+    },
+    {
+      "from": "NCT03498235",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "Sevoflurane",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT03498235",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "Propofol",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT02888535",
+      "type": "TRIAL_HAS_PHASE",
+      "to": "Not Applicable",
+      "target_type": "Phase"
+    },
+    {
+      "from": "NCT02888535",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Primary Immune Deficiency Disorder",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT02888535",
+      "type": "TRIAL_HAS_SPONSOR",
+      "to": "University Hospital, Caen",
+      "target_type": "Sponsor"
+    },
+    {
+      "from": "NCT02888535",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "Internal Medicine consultation",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT05177835",
+      "type": "TRIAL_HAS_PHASE",
+      "to": "PHASE2",
+      "target_type": "Phase"
+    },
+    {
+      "from": "NCT05177835",
+      "type": "TRIAL_USES_DRUG",
+      "to": "ABX464",
+      "target_type": "Drug"
+    },
+    {
+      "from": "NCT05177835",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Ulcerative Colitis",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT05177835",
+      "type": "TRIAL_HAS_SPONSOR",
+      "to": "Abivax S.A.",
+      "target_type": "Sponsor"
+    },
+    {
+      "from": "NCT05177835",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "ABX464",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT04544735",
+      "type": "TRIAL_HAS_PHASE",
+      "to": "NA",
+      "target_type": "Phase"
+    },
+    {
+      "from": "NCT04544735",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Sexual Dysfunction",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT04544735",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Pelvic Floor Disorders",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT04544735",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Gynecologic Cancer",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT04544735",
+      "type": "TRIAL_HAS_SPONSOR",
+      "to": "Duke University",
+      "target_type": "Sponsor"
+    },
+    {
+      "from": "NCT04544735",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "Integrated Physical Therapy and Coping Skills Training",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT06599008",
+      "type": "TRIAL_HAS_PHASE",
+      "to": "Not Applicable",
+      "target_type": "Phase"
+    },
+    {
+      "from": "NCT06599008",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Incidence of Junctional Rhythm",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT06599008",
+      "type": "TRIAL_HAS_SPONSOR",
+      "to": "University Hospital, Clermont-Ferrand",
+      "target_type": "Sponsor"
+    },
+    {
+      "from": "NCT00005508",
+      "type": "TRIAL_HAS_PHASE",
+      "to": "Not Applicable",
+      "target_type": "Phase"
+    },
+    {
+      "from": "NCT00005508",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Cardiovascular Diseases",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT00005508",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Coronary Disease",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT00005508",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Heart Diseases",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT00005508",
+      "type": "TRIAL_HAS_SPONSOR",
+      "to": "National Heart, Lung, and Blood Institute (NHLBI)",
+      "target_type": "Sponsor"
+    },
+    {
+      "from": "NCT01228708",
+      "type": "TRIAL_HAS_PHASE",
+      "to": "NA",
+      "target_type": "Phase"
+    },
+    {
+      "from": "NCT01228708",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Implementation of a Chronic Disease Management Programme",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT01228708",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "COPD",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT01228708",
+      "type": "TRIAL_HAS_SPONSOR",
+      "to": "University of Aarhus",
+      "target_type": "Sponsor"
+    },
+    {
+      "from": "NCT01228708",
+      "type": "TRIAL_HAS_SPONSOR",
+      "to": "Research Unit for General Practice, Aarhus University",
+      "target_type": "Sponsor"
+    },
+    {
+      "from": "NCT01228708",
+      "type": "TRIAL_HAS_SPONSOR",
+      "to": "Ringkoebing-Skjern Municipality, Denmark.",
+      "target_type": "Sponsor"
+    },
+    {
+      "from": "NCT01228708",
+      "type": "TRIAL_HAS_SPONSOR",
+      "to": "Region MidtJylland Denmark",
+      "target_type": "Sponsor"
+    },
+    {
+      "from": "NCT01228708",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "Active implementation of a guideline for chronic disease",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT00190008",
+      "type": "TRIAL_HAS_PHASE",
+      "to": "PHASE3",
+      "target_type": "Phase"
+    },
+    {
+      "from": "NCT00190008",
+      "type": "TRIAL_USES_DRUG",
+      "to": "piracetam",
+      "target_type": "Drug"
+    },
+    {
+      "from": "NCT00190008",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Tardive Dyskinesia",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT00190008",
+      "type": "TRIAL_HAS_SPONSOR",
+      "to": "Beersheva Mental Health Center",
+      "target_type": "Sponsor"
+    },
+    {
+      "from": "NCT00190008",
+      "type": "TRIAL_HAS_SPONSOR",
+      "to": "Stanley Medical Research Institute",
+      "target_type": "Sponsor"
+    },
+    {
+      "from": "NCT00190008",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "piracetam",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT03602508",
+      "type": "TRIAL_HAS_PHASE",
+      "to": "Not Applicable",
+      "target_type": "Phase"
+    },
+    {
+      "from": "NCT03602508",
+      "type": "TRIAL_USES_DRUG",
+      "to": "mirabegron",
+      "target_type": "Drug"
+    },
+    {
+      "from": "NCT03602508",
+      "type": "TRIAL_USES_DRUG",
+      "to": "solifenacin",
+      "target_type": "Drug"
+    },
+    {
+      "from": "NCT03602508",
+      "type": "TRIAL_USES_DRUG",
+      "to": "darifenacin",
+      "target_type": "Drug"
+    },
+    {
+      "from": "NCT03602508",
+      "type": "TRIAL_USES_DRUG",
+      "to": "imidafenacin",
+      "target_type": "Drug"
+    },
+    {
+      "from": "NCT03602508",
+      "type": "TRIAL_USES_DRUG",
+      "to": "tolterodine",
+      "target_type": "Drug"
+    },
+    {
+      "from": "NCT03602508",
+      "type": "TRIAL_USES_DRUG",
+      "to": "oxybutynin",
+      "target_type": "Drug"
+    },
+    {
+      "from": "NCT03602508",
+      "type": "TRIAL_USES_DRUG",
+      "to": "trospium",
+      "target_type": "Drug"
+    },
+    {
+      "from": "NCT03602508",
+      "type": "TRIAL_USES_DRUG",
+      "to": "fesoterodine",
+      "target_type": "Drug"
+    },
+    {
+      "from": "NCT03602508",
+      "type": "TRIAL_USES_DRUG",
+      "to": "propiverine",
+      "target_type": "Drug"
+    },
+    {
+      "from": "NCT03602508",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Overactive Bladder (OAB)",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT03602508",
+      "type": "TRIAL_HAS_SPONSOR",
+      "to": "Astellas Pharma Singapore Pte. Ltd.",
+      "target_type": "Sponsor"
+    },
+    {
+      "from": "NCT03602508",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "mirabegron",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT03602508",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "solifenacin",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT03602508",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "darifenacin",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT03602508",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "imidafenacin",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT03602508",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "tolterodine",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT03602508",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "oxybutynin",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT03602508",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "trospium",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT03602508",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "fesoterodine",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT03602508",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "propiverine",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT02644408",
+      "type": "TRIAL_HAS_PHASE",
+      "to": "PHASE3",
+      "target_type": "Phase"
+    },
+    {
+      "from": "NCT02644408",
+      "type": "TRIAL_USES_DRUG",
+      "to": "Megestrol\uff08Yining\uff09",
+      "target_type": "Drug"
+    },
+    {
+      "from": "NCT02644408",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Stage III Esophageal Squamous Cell Carcinoma",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT02644408",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Stage II Esophageal Squamous Cell Carcinoma",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT02644408",
+      "type": "TRIAL_HAS_SPONSOR",
+      "to": "The First Affiliated Hospital of Henan University of Science and Technology",
+      "target_type": "Sponsor"
+    },
+    {
+      "from": "NCT02644408",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "Megestrol\uff08Yining\uff09",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT02644408",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "radiotherapy",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT02644408",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "chemotherapy",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT06593808",
+      "type": "TRIAL_HAS_PHASE",
+      "to": "NA",
+      "target_type": "Phase"
+    },
+    {
+      "from": "NCT06593808",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Preterm Birth Complication",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT06593808",
+      "type": "TRIAL_HAS_SPONSOR",
+      "to": "Fondazione Policlinico Universitario Agostino Gemelli IRCCS",
+      "target_type": "Sponsor"
+    },
+    {
+      "from": "NCT06593808",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "Weaning from the incubator to open coat at a weight greater than or equal to 1400 grams",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT03974308",
+      "type": "TRIAL_HAS_PHASE",
+      "to": "NA",
+      "target_type": "Phase"
+    },
+    {
+      "from": "NCT03974308",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Spine Osteoarthritis",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT03974308",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Spa Resorts",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT03974308",
+      "type": "TRIAL_HAS_SPONSOR",
+      "to": "University of Rzeszow",
+      "target_type": "Sponsor"
+    },
+    {
+      "from": "NCT03974308",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "Comprehensive physiotherapy including balneotherapy and filling questionaire",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT03974308",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "Comprehensive physiotherapy without balneotherapy and filling questionaire",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT03974308",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "No intervention, only filling questionaire",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT05882708",
+      "type": "TRIAL_HAS_PHASE",
+      "to": "PHASE4",
+      "target_type": "Phase"
+    },
+    {
+      "from": "NCT05882708",
+      "type": "TRIAL_USES_DRUG",
+      "to": "Ivabradine",
+      "target_type": "Drug"
+    },
+    {
+      "from": "NCT05882708",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Sepsis",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT05882708",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Ivabradine",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT05882708",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Hemodynamics",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT05882708",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Heart Rate Control",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT05882708",
+      "type": "TRIAL_HAS_SPONSOR",
+      "to": "Second Affiliated Hospital of Guangzhou Medical University",
+      "target_type": "Sponsor"
+    },
+    {
+      "from": "NCT05882708",
+      "type": "TRIAL_HAS_SPONSOR",
+      "to": "The Third Affiliated Hospital of Guangzhou Medical University",
+      "target_type": "Sponsor"
+    },
+    {
+      "from": "NCT05882708",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "Ivabradine",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT02201108",
+      "type": "TRIAL_HAS_PHASE",
+      "to": "PHASE3",
+      "target_type": "Phase"
+    },
+    {
+      "from": "NCT02201108",
+      "type": "TRIAL_USES_DRUG",
+      "to": "Teriflunomide",
+      "target_type": "Drug"
+    },
+    {
+      "from": "NCT02201108",
+      "type": "TRIAL_USES_DRUG",
+      "to": "Placebo",
+      "target_type": "Drug"
+    },
+    {
+      "from": "NCT02201108",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Multiple Sclerosis",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT02201108",
+      "type": "TRIAL_HAS_SPONSOR",
+      "to": "Genzyme, a Sanofi Company",
+      "target_type": "Sponsor"
+    },
+    {
+      "from": "NCT02201108",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "Teriflunomide",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT02201108",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "Placebo",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT05338008",
+      "type": "TRIAL_HAS_PHASE",
+      "to": "NA",
+      "target_type": "Phase"
+    },
+    {
+      "from": "NCT05338008",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Hip",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT05338008",
+      "type": "TRIAL_HAS_SPONSOR",
+      "to": "The Affiliated Hospital of Qingdao University",
+      "target_type": "Sponsor"
+    },
+    {
+      "from": "NCT05338008",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "Intrawound administration of vancomycin after closure of the arthrotomy",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT04174508",
+      "type": "TRIAL_HAS_PHASE",
+      "to": "Not Applicable",
+      "target_type": "Phase"
+    },
+    {
+      "from": "NCT04174508",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Diabetes",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT04174508",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Pediatric Disorder",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT04174508",
+      "type": "TRIAL_HAS_SPONSOR",
+      "to": "Centre Hospitalier Universitaire de la R\u00e9union",
+      "target_type": "Sponsor"
+    },
+    {
+      "from": "NCT00256308",
+      "type": "TRIAL_HAS_PHASE",
+      "to": "PHASE2",
+      "target_type": "Phase"
+    },
+    {
+      "from": "NCT00256308",
+      "type": "TRIAL_USES_DRUG",
+      "to": "Oxaliplatin",
+      "target_type": "Drug"
+    },
+    {
+      "from": "NCT00256308",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Head and Neck Cancer",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT00256308",
+      "type": "TRIAL_HAS_SPONSOR",
+      "to": "University of California, Irvine",
+      "target_type": "Sponsor"
+    },
+    {
+      "from": "NCT00256308",
+      "type": "TRIAL_HAS_SPONSOR",
+      "to": "Sanofi",
+      "target_type": "Sponsor"
+    },
+    {
+      "from": "NCT00256308",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "Oxaliplatin",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT00256308",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "Radiation",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT02780908",
+      "type": "TRIAL_HAS_PHASE",
+      "to": "NA",
+      "target_type": "Phase"
+    },
+    {
+      "from": "NCT02780908",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Hypoxia",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT02780908",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Altitude Sickness",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT02780908",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Tolerance",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT02780908",
+      "type": "TRIAL_HAS_SPONSOR",
+      "to": "Jozef Stefan Institute",
+      "target_type": "Sponsor"
+    },
+    {
+      "from": "NCT02780908",
+      "type": "TRIAL_HAS_SPONSOR",
+      "to": "University of Ljubljana School of Medicine, Slovenia",
+      "target_type": "Sponsor"
+    },
+    {
+      "from": "NCT02780908",
+      "type": "TRIAL_HAS_SPONSOR",
+      "to": "University Medical Centre Ljubljana",
+      "target_type": "Sponsor"
+    },
+    {
+      "from": "NCT02780908",
+      "type": "TRIAL_HAS_SPONSOR",
+      "to": "University of Lausanne",
+      "target_type": "Sponsor"
+    },
+    {
+      "from": "NCT02780908",
+      "type": "TRIAL_HAS_SPONSOR",
+      "to": "University of Lyon",
+      "target_type": "Sponsor"
+    },
+    {
+      "from": "NCT02780908",
+      "type": "TRIAL_HAS_SPONSOR",
+      "to": "Lancaster University",
+      "target_type": "Sponsor"
+    },
+    {
+      "from": "NCT02780908",
+      "type": "TRIAL_HAS_SPONSOR",
+      "to": "University of Ljubljana",
+      "target_type": "Sponsor"
+    },
+    {
+      "from": "NCT02780908",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "Graded exercise testing",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT02780908",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "Resting testing",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT04979208",
+      "type": "TRIAL_HAS_PHASE",
+      "to": "Not Applicable",
+      "target_type": "Phase"
+    },
+    {
+      "from": "NCT04979208",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Coronavirus Disease 2019",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT04979208",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Stroke",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT04979208",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Acute Myocardial Infarction",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT04979208",
+      "type": "TRIAL_HAS_SPONSOR",
+      "to": "University Hospital, Bordeaux",
+      "target_type": "Sponsor"
+    },
+    {
+      "from": "NCT02228525",
+      "type": "TRIAL_HAS_PHASE",
+      "to": "PHASE2",
+      "target_type": "Phase"
+    },
+    {
+      "from": "NCT02228525",
+      "type": "TRIAL_USES_DRUG",
+      "to": "selinexor (KPT-330)",
+      "target_type": "Drug"
+    },
+    {
+      "from": "NCT02228525",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Myelodysplastic Syndromes",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT02228525",
+      "type": "TRIAL_HAS_SPONSOR",
+      "to": "Memorial Sloan Kettering Cancer Center",
+      "target_type": "Sponsor"
+    },
+    {
+      "from": "NCT02228525",
+      "type": "TRIAL_HAS_SPONSOR",
+      "to": "M.D. Anderson Cancer Center",
+      "target_type": "Sponsor"
+    },
+    {
+      "from": "NCT02228525",
+      "type": "TRIAL_HAS_SPONSOR",
+      "to": "Columbia University",
+      "target_type": "Sponsor"
+    },
+    {
+      "from": "NCT02228525",
+      "type": "TRIAL_HAS_SPONSOR",
+      "to": "Karyopharm Therapeutics Inc",
+      "target_type": "Sponsor"
+    },
+    {
+      "from": "NCT02228525",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "selinexor (KPT-330)",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT05241925",
+      "type": "TRIAL_HAS_PHASE",
+      "to": "NA",
+      "target_type": "Phase"
+    },
+    {
+      "from": "NCT05241925",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Breast Cancer Female",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT05241925",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Exercise Addiction",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT05241925",
+      "type": "TRIAL_HAS_SPONSOR",
+      "to": "University of Nove de Julho",
+      "target_type": "Sponsor"
+    },
+    {
+      "from": "NCT05241925",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "Rehabilitation, exercise",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT01087125",
+      "type": "TRIAL_HAS_PHASE",
+      "to": "Not Applicable",
+      "target_type": "Phase"
+    },
+    {
+      "from": "NCT01087125",
+      "type": "TRIAL_USES_DRUG",
+      "to": "No Interventions",
+      "target_type": "Drug"
+    },
+    {
+      "from": "NCT01087125",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Rheumatoid Arthritis",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT01087125",
+      "type": "TRIAL_HAS_SPONSOR",
+      "to": "Bristol-Myers Squibb",
+      "target_type": "Sponsor"
+    },
+    {
+      "from": "NCT01087125",
+      "type": "TRIAL_HAS_SPONSOR",
+      "to": "University of California, San Diego",
+      "target_type": "Sponsor"
+    },
+    {
+      "from": "NCT01087125",
+      "type": "TRIAL_HAS_SPONSOR",
+      "to": "The Organization of Teratology Information Specialists",
+      "target_type": "Sponsor"
+    },
+    {
+      "from": "NCT01087125",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "No Interventions",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT04269525",
+      "type": "TRIAL_HAS_PHASE",
+      "to": "PHASE2",
+      "target_type": "Phase"
+    },
+    {
+      "from": "NCT04269525",
+      "type": "TRIAL_USES_DRUG",
+      "to": "UC-MSCs",
+      "target_type": "Drug"
+    },
+    {
+      "from": "NCT04269525",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Pneumonia, Viral",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT04269525",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Pneumonia, Ventilator-Associated",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT04269525",
+      "type": "TRIAL_HAS_SPONSOR",
+      "to": "ZhiYong Peng",
+      "target_type": "Sponsor"
+    },
+    {
+      "from": "NCT04269525",
+      "type": "TRIAL_HAS_SPONSOR",
+      "to": "Tuohua Biological Technology Co. Ltd",
+      "target_type": "Sponsor"
+    },
+    {
+      "from": "NCT04269525",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "UC-MSCs",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT07029425",
+      "type": "TRIAL_HAS_PHASE",
+      "to": "NA",
+      "target_type": "Phase"
+    },
+    {
+      "from": "NCT07029425",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Attention Deficit Hyperactivity Disorder (ADHD)",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT07029425",
+      "type": "TRIAL_HAS_SPONSOR",
+      "to": "JJ JIMENEZ-REJANO",
+      "target_type": "Sponsor"
+    },
+    {
+      "from": "NCT07029425",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "Procedure: craniosacral therapy techniques.",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT07029425",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "Placebo Group",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT01981525",
+      "type": "TRIAL_HAS_PHASE",
+      "to": "PHASE1",
+      "target_type": "Phase"
+    },
+    {
+      "from": "NCT01981525",
+      "type": "TRIAL_USES_DRUG",
+      "to": "Metformin",
+      "target_type": "Drug"
+    },
+    {
+      "from": "NCT01981525",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Li-Fraumeni Syndrome",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT01981525",
+      "type": "TRIAL_HAS_SPONSOR",
+      "to": "National Cancer Institute (NCI)",
+      "target_type": "Sponsor"
+    },
+    {
+      "from": "NCT01981525",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "Metformin",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT07913425",
+      "type": "TRIAL_HAS_PHASE",
+      "to": "NA",
+      "target_type": "Phase"
+    },
+    {
+      "from": "NCT07913425",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Self Injurious Behavior",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT07913425",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Self Injurious Behavior Without Suicidal Intent",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT07913425",
+      "type": "TRIAL_HAS_SPONSOR",
+      "to": "University of Haifa",
+      "target_type": "Sponsor"
+    },
+    {
+      "from": "NCT07913425",
+      "type": "TRIAL_HAS_SPONSOR",
+      "to": "Psychological and Counseling Services (SHEFI)",
+      "target_type": "Sponsor"
+    },
+    {
+      "from": "NCT07913425",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "Cutting Down Program - a three-month cognitive-behavioral psychotherapy focused on reducing self-injury urges and behaviors in adolescents",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT06535425",
+      "type": "TRIAL_HAS_PHASE",
+      "to": "NA",
+      "target_type": "Phase"
+    },
+    {
+      "from": "NCT06535425",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Knee Osteoarthrosis",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT06535425",
+      "type": "TRIAL_HAS_SPONSOR",
+      "to": "Chengdu Sport University",
+      "target_type": "Sponsor"
+    },
+    {
+      "from": "NCT06535425",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "Platelet-Rich Plasma",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT06535425",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "Isometric Contractions of Quadriceps",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT06535425",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "Platelet-Rich Plasma Combined with Isometric Contractions of Quadriceps",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT06535425",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "Control",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT00858325",
+      "type": "TRIAL_HAS_PHASE",
+      "to": "PHASE1",
+      "target_type": "Phase"
+    },
+    {
+      "from": "NCT00858325",
+      "type": "TRIAL_USES_DRUG",
+      "to": "Daptomycin",
+      "target_type": "Drug"
+    },
+    {
+      "from": "NCT00858325",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Healthy",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT00858325",
+      "type": "TRIAL_HAS_SPONSOR",
+      "to": "AstraZeneca",
+      "target_type": "Sponsor"
+    },
+    {
+      "from": "NCT00858325",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "Daptomycin",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT04365725",
+      "type": "TRIAL_HAS_PHASE",
+      "to": "Not Applicable",
+      "target_type": "Phase"
+    },
+    {
+      "from": "NCT04365725",
+      "type": "TRIAL_USES_DRUG",
+      "to": "Remdesivir",
+      "target_type": "Drug"
+    },
+    {
+      "from": "NCT04365725",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "COVID-19",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT04365725",
+      "type": "TRIAL_HAS_SPONSOR",
+      "to": "Assistance Publique - H\u00f4pitaux de Paris",
+      "target_type": "Sponsor"
+    },
+    {
+      "from": "NCT04365725",
+      "type": "TRIAL_HAS_SPONSOR",
+      "to": "URC-CIC Paris Descartes Necker Cochin",
+      "target_type": "Sponsor"
+    },
+    {
+      "from": "NCT04365725",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "Remdesivir",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT02864225",
+      "type": "TRIAL_HAS_PHASE",
+      "to": "PHASE3",
+      "target_type": "Phase"
+    },
+    {
+      "from": "NCT02864225",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Fetal Heartbeat Tracings",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT02864225",
+      "type": "TRIAL_HAS_SPONSOR",
+      "to": "Tel-Aviv Sourasky Medical Center",
+      "target_type": "Sponsor"
+    },
+    {
+      "from": "NCT02864225",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "Scalp electrode,",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT02864225",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "Fetal doppler",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT02864225",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "EUM",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT03314025",
+      "type": "TRIAL_HAS_PHASE",
+      "to": "PHASE2",
+      "target_type": "Phase"
+    },
+    {
+      "from": "NCT03314025",
+      "type": "TRIAL_USES_DRUG",
+      "to": "Tamsulosin Hydrochloride 0.4 MG",
+      "target_type": "Drug"
+    },
+    {
+      "from": "NCT03314025",
+      "type": "TRIAL_USES_DRUG",
+      "to": "Placebo oral capsule",
+      "target_type": "Drug"
+    },
+    {
+      "from": "NCT03314025",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Urinary Retention",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT03314025",
+      "type": "TRIAL_HAS_SPONSOR",
+      "to": "CHU de Quebec-Universite Laval",
+      "target_type": "Sponsor"
+    },
+    {
+      "from": "NCT03314025",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "Tamsulosin Hydrochloride 0.4 MG",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT03314025",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "Placebo oral capsule",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT03314025",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "Foley catheter",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT04253925",
+      "type": "TRIAL_HAS_PHASE",
+      "to": "NA",
+      "target_type": "Phase"
+    },
+    {
+      "from": "NCT04253925",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Stress Urinary Incontinence",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT04253925",
+      "type": "TRIAL_HAS_SPONSOR",
+      "to": "Cairo University",
+      "target_type": "Sponsor"
+    },
+    {
+      "from": "NCT04253925",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "Kegel exercises",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT01322425",
+      "type": "TRIAL_HAS_PHASE",
+      "to": "Not Applicable",
+      "target_type": "Phase"
+    },
+    {
+      "from": "NCT01322425",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Fibromyalgia",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT01322425",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Pain",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT01322425",
+      "type": "TRIAL_HAS_SPONSOR",
+      "to": "University of Minnesota",
+      "target_type": "Sponsor"
+    },
+    {
+      "from": "NCT02491125",
+      "type": "TRIAL_HAS_PHASE",
+      "to": "NA",
+      "target_type": "Phase"
+    },
+    {
+      "from": "NCT02491125",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Change of Transit or Circulation",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT02491125",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Obesity",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT02491125",
+      "type": "TRIAL_HAS_SPONSOR",
+      "to": "Maastricht University Medical Center",
+      "target_type": "Sponsor"
+    },
+    {
+      "from": "NCT02491125",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "soluble wheat bran fibre",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT02491125",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "Placebo",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT00885625",
+      "type": "TRIAL_HAS_PHASE",
+      "to": "PHASE4",
+      "target_type": "Phase"
+    },
+    {
+      "from": "NCT00885625",
+      "type": "TRIAL_USES_DRUG",
+      "to": "7-valent pneumococcal conjugated vaccine",
+      "target_type": "Drug"
+    },
+    {
+      "from": "NCT00885625",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Invasive Pneumococcal Disease",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT00885625",
+      "type": "TRIAL_HAS_SPONSOR",
+      "to": "National Taiwan University Hospital",
+      "target_type": "Sponsor"
+    },
+    {
+      "from": "NCT00885625",
+      "type": "TRIAL_HAS_SPONSOR",
+      "to": "National Science and Technology Council, Taiwan",
+      "target_type": "Sponsor"
+    },
+    {
+      "from": "NCT00885625",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "7-valent pneumococcal conjugated vaccine",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT07777777",
+      "type": "TRIAL_HAS_PHASE",
+      "to": "Phase 3",
+      "target_type": "Phase"
+    },
+    {
+      "from": "NCT07777777",
+      "type": "TRIAL_USES_DRUG",
+      "to": "Metformin",
+      "target_type": "Drug"
+    },
+    {
+      "from": "NCT07777777",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Metabolic Syndrome",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT07777777",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Diabetes",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT07777777",
+      "type": "TRIAL_HAS_SPONSOR",
+      "to": "Mayo Clinic",
+      "target_type": "Sponsor"
+    },
+    {
+      "from": "NCT07777777",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "Metformin 500mg",
+      "target_type": "Intervention"
+    },
+    {
+      "from": "NCT08888888",
+      "type": "TRIAL_HAS_PHASE",
+      "to": "Phase 2",
+      "target_type": "Phase"
+    },
+    {
+      "from": "NCT08888888",
+      "type": "TRIAL_USES_DRUG",
+      "to": "Metformin",
+      "target_type": "Drug"
+    },
+    {
+      "from": "NCT08888888",
+      "type": "TRIAL_STUDIES_CONDITION",
+      "to": "Polycystic Ovary Syndrome",
+      "target_type": "Condition"
+    },
+    {
+      "from": "NCT08888888",
+      "type": "TRIAL_HAS_SPONSOR",
+      "to": "Johns Hopkins",
+      "target_type": "Sponsor"
+    },
+    {
+      "from": "NCT08888888",
+      "type": "TRIAL_HAS_INTERVENTION",
+      "to": "Metformin Extended Release",
+      "target_type": "Intervention"
+    }
+  ]
+}
